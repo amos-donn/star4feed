@@ -788,10 +788,28 @@ a.chip:active { background: var(--hairline); }
   .footer-inner { padding: 24px 32px 48px; }
 }
 
+/* Theme cross-fade. The class is added only while switching, so first paint stays instant. */
+html.theme-fade,
+html.theme-fade body,
+html.theme-fade body *,
+html.theme-fade body *::before,
+html.theme-fade body *::after {
+  transition-property: background-color, color, border-color, fill, stroke, outline-color, text-decoration-color, box-shadow !important;
+  transition-duration: 240ms !important;
+  transition-timing-function: ease !important;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.001ms !important;
     animation-delay: 0ms !important;
+    transition: none !important;
+  }
+  html.theme-fade,
+  html.theme-fade body,
+  html.theme-fade body *,
+  html.theme-fade body *::before,
+  html.theme-fade body *::after {
     transition: none !important;
   }
 }

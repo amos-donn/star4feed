@@ -665,6 +665,30 @@
     el.innerHTML = html;
   }
 
+  var themeFadeTimer = null;
+
+  function applyTheme(theme, animate) {
+    var root = document.documentElement;
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (themeFadeTimer) { clearTimeout(themeFadeTimer); themeFadeTimer = null; }
+    if (animate && !reduce) {
+      root.classList.add('theme-fade');
+      // Flush styles once so the browser sees the transition rules before the
+      // theme attribute changes. Without this, the colours snap in the same frame.
+      void root.offsetWidth;
+      // Re-arm the timer on every click so rapid switches never queue or cut off.
+      themeFadeTimer = setTimeout(function () {
+        themeFadeTimer = null;
+        root.classList.remove('theme-fade');
+      }, 320);
+    } else {
+      root.classList.remove('theme-fade');
+    }
+    root.setAttribute('data-theme', theme);
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', theme === 'dark' ? '#121211' : '#FBFAF8');
+  }
+
   function renderThemeToggle() {
     var btn = document.getElementById('theme-toggle');
     if (!btn) return;
@@ -866,13 +890,14 @@
   // ---------- init ----------
 
   function init() {
+    applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light', false);
     renderThemeToggle();
     renderRoute();
     loadFeed();
 
     document.getElementById('theme-toggle').addEventListener('click', function () {
       var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-      document.documentElement.setAttribute('data-theme', next);
+      applyTheme(next, true);
       try { localStorage.setItem(THEME_KEY, next); } catch (e) {}
       renderThemeToggle();
     });
