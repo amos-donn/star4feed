@@ -1,0 +1,14 @@
+{
+  "name": "star4feed",
+  "private": true,
+  "version": "1.0.0",
+  "description": "star4FEED — a calm wrapper for Star Theatre of St. Johnsbury showtimes.",
+  "type": "module",
+  "scripts": {
+    "snapshot": "node scripts/build-feed.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
