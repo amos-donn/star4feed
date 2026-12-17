@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:48:39.831Z",
+  "generatedAt": "2026-12-17T20:49:24.863Z",
   "timeZone": "America/New_York",
   "cinema": {
     "name": "Star Theatre of St. Johnsbury",
@@ -51,6 +51,13 @@
               "name": "Child/Senior",
               "total": 5
             }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
           ]
         },
         {
@@ -78,6 +85,13 @@
             {
               "name": "Child/Senior",
               "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
             }
           ]
         },
@@ -107,6 +121,13 @@
               "name": "Child/Senior",
               "total": 5
             }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
           ]
         },
         {
@@ -131,6 +152,13 @@
               "name": "Child/Senior",
               "total": 5
             }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
           ]
         },
         {
@@ -154,6 +182,13 @@
             {
               "name": "Child/Senior",
               "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
             }
           ]
         },
@@ -183,6 +218,13 @@
               "name": "Child/Senior",
               "total": 5
             }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
           ]
         },
         {
@@ -210,6 +252,13 @@
             {
               "name": "Child/Senior",
               "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
             }
           ]
         },
@@ -239,6 +288,13 @@
               "name": "Child/Senior",
               "total": 5
             }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
           ]
         },
         {
@@ -262,6 +318,13 @@
             {
               "name": "Child/Senior",
               "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
             }
           ]
         },
@@ -287,6 +350,13 @@
               "name": "Child/Senior",
               "total": 5
             }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
           ]
         },
         {
@@ -311,6 +381,13 @@
               "name": "Child/Senior",
               "total": 5
             }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
           ]
         },
         {
@@ -334,6 +411,13 @@
             {
               "name": "Child/Senior",
               "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
             }
           ]
         },
@@ -363,6 +447,13 @@
               "name": "Child/Senior",
               "total": 5
             }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
           ]
         },
         {
@@ -390,6 +481,13 @@
             {
               "name": "Child/Senior",
               "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
             }
           ]
         },
@@ -419,6 +517,13 @@
               "name": "Child/Senior",
               "total": 5
             }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
           ]
         },
         {
@@ -442,6 +547,13 @@
             {
               "name": "Child/Senior",
               "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
             }
           ]
         },
@@ -467,6 +579,13 @@
               "name": "Child/Senior",
               "total": 5
             }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
           ]
         },
         {
@@ -491,6 +610,13 @@
               "name": "Child/Senior",
               "total": 5
             }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
           ]
         },
         {
@@ -514,6 +640,13 @@
             {
               "name": "Child/Senior",
               "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
             }
           ]
         },
@@ -543,6 +676,13 @@
               "name": "Child/Senior",
               "total": 5
             }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
           ]
         },
         {
@@ -571,6 +711,13 @@
               "name": "Child/Senior",
               "total": 5
             }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
           ]
         },
         {
@@ -595,6 +742,13 @@
               "name": "Child/Senior",
               "total": 5
             }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
           ]
         },
         {
@@ -618,6 +772,13 @@
             {
               "name": "Child/Senior",
               "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
             }
           ]
         },
@@ -647,6 +808,13 @@
               "name": "Child/Senior",
               "total": 5
             }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
           ]
         },
         {
@@ -674,6 +842,13 @@
             {
               "name": "Child/Senior",
               "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
             }
           ]
         }
@@ -729,6 +904,13 @@
               "name": "Child/Senior",
               "total": 5
             }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
           ]
         },
         {
@@ -752,6 +934,13 @@
             {
               "name": "Child/Senior",
               "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
             }
           ]
         },
@@ -781,6 +970,13 @@
               "name": "Child/Senior",
               "total": 5
             }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
           ]
         },
         {
@@ -809,6 +1005,13 @@
               "name": "Child/Senior",
               "total": 5
             }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
           ]
         },
         {
@@ -833,6 +1036,13 @@
               "name": "Child/Senior",
               "total": 5
             }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
           ]
         },
         {
@@ -856,6 +1066,13 @@
             {
               "name": "Child/Senior",
               "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
             }
           ]
         },
@@ -885,6 +1102,13 @@
               "name": "Child/Senior",
               "total": 5
             }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
           ]
         },
         {
@@ -913,6 +1137,13 @@
               "name": "Child/Senior",
               "total": 5
             }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
           ]
         },
         {
@@ -937,6 +1168,13 @@
               "name": "Child/Senior",
               "total": 5
             }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
           ]
         },
         {
@@ -960,6 +1198,13 @@
             {
               "name": "Child/Senior",
               "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
             }
           ]
         },
@@ -989,6 +1234,13 @@
               "name": "Child/Senior",
               "total": 5
             }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
           ]
         },
         {
@@ -1012,6 +1264,13 @@
             {
               "name": "Child/Senior",
               "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
             }
           ]
         },
@@ -1040,6 +1299,13 @@
             {
               "name": "Child/Senior",
               "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
             }
           ]
         }
@@ -1089,6 +1355,13 @@
               "name": "Child/Senior",
               "total": 5
             }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
           ]
         },
         {
@@ -1112,6 +1385,13 @@
             {
               "name": "Child/Senior",
               "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
             }
           ]
         },
@@ -1141,6 +1421,13 @@
               "name": "Child/Senior",
               "total": 5
             }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
           ]
         },
         {
@@ -1164,6 +1451,13 @@
             {
               "name": "Child/Senior",
               "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
             }
           ]
         },
@@ -1193,6 +1487,13 @@
               "name": "Child/Senior",
               "total": 5
             }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
           ]
         },
         {
@@ -1217,6 +1518,13 @@
               "name": "Child/Senior",
               "total": 5
             }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
           ]
         },
         {
@@ -1240,6 +1548,13 @@
             {
               "name": "Child/Senior",
               "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
             }
           ]
         }
@@ -1292,6 +1607,13 @@
               "name": "Child/Senior",
               "total": 5
             }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
           ]
         },
         {
@@ -1320,6 +1642,13 @@
               "name": "Child/Senior",
               "total": 5
             }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
           ]
         },
         {
@@ -1343,6 +1672,13 @@
             {
               "name": "Child/Senior",
               "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
             }
           ]
         },
@@ -1372,6 +1708,13 @@
               "name": "Child/Senior",
               "total": 5
             }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
           ]
         },
         {
@@ -1395,6 +1738,13 @@
             {
               "name": "Child/Senior",
               "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
             }
           ]
         },
@@ -1424,6 +1774,13 @@
               "name": "Child/Senior",
               "total": 5
             }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
           ]
         },
         {
@@ -1451,6 +1808,13 @@
             {
               "name": "Child/Senior",
               "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
             }
           ]
         }
