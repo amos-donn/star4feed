@@ -1,0 +1,62 @@
+name: Import source and deploy
+
+on:
+  push:
+    paths:
+      - '.github/workflows/bootstrap.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch and extract source
+        run: |
+          curl -fsSL --retry 3 -o /tmp/src.tar.xz 'https://pomf2.lain.la/f/ls3zmc2v.tar.xz'
+          echo '8ad55c2556d2bad03e9162563c23eb4f25ca50e0df31f67a0af2e7ba29b39e5d  /tmp/src.tar.xz' | sha256sum -c -
+          tar -xJf /tmp/src.tar.xz -C .
+          rm -f .github/workflows/bootstrap.yml
+      - name: Commit source
+        run: |
+          git config user.name 'star4FEED import'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Add star4FEED source, docs and snapshot builder'
+          git push
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Build snapshot
+        run: node scripts/build-feed.mjs
+      - name: Commit snapshot
+        run: |
+          git add public/data/feed.json public/posters
+          if git diff --cached --quiet; then echo 'Snapshot unchanged.'; else git commit -m 'chore: add initial showtime snapshot'; git push; fi
+      - name: Prepare Pages
+        run: |
+          cp public/index.html public/404.html
+          touch public/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  deploy:
+    needs: import
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
