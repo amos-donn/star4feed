@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Now showing · star4FEED</title>
+<meta name="description" content="What is playing at Star Theatre of St. Johnsbury, with showtimes and links to buy tickets.">
+<script>
+(function () {
+  var p = location.pathname;
+  var b = p.indexOf('/star4feed/') === 0 ? '/star4feed/' : '/';
+  document.write('<base href="' + b + '">');
+})();
+</script>
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('star4feed-theme');
+    if (!t) {
+      t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) {
+    document.documentElement.setAttribute('data-theme', 'light');
+  }
+})();
+</script>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="wordmark" href="./" data-link aria-label="star4FEED home"><span class="wordmark-serif">star</span><span class="wordmark-sans">4FEED</span></a>
+    <nav class="tabs" aria-label="Views">
+      <a class="tab" href="./" data-nav="now" data-link>Now showing</a>
+      <a class="tab" href="coming-soon" data-nav="soon" data-link>Coming soon</a>
+    </nav>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false"></button>
+  </div>
+</header>
+<main id="main" class="content" tabindex="-1">
+  <div class="skeleton" aria-hidden="true">
+    <div class="page-header"><div class="sk sk-title"></div><div class="sk sk-lede"></div></div>
+    <div class="sk-row"><div class="sk sk-poster"></div><div class="sk-lines"><div class="sk sk-bar sk-w60"></div><div class="sk sk-bar sk-w40"></div><div class="sk sk-bar sk-w50"></div></div></div>
+    <div class="sk-row"><div class="sk sk-poster"></div><div class="sk-lines"><div class="sk sk-bar sk-w60"></div><div class="sk sk-bar sk-w40"></div><div class="sk sk-bar sk-w50"></div></div></div>
+    <div class="sk-row"><div class="sk sk-poster"></div><div class="sk-lines"><div class="sk sk-bar sk-w60"></div><div class="sk sk-bar sk-w40"></div><div class="sk sk-bar sk-w50"></div></div></div>
+    <div class="sk-row"><div class="sk sk-poster"></div><div class="sk-lines"><div class="sk sk-bar sk-w60"></div><div class="sk sk-bar sk-w40"></div><div class="sk sk-bar sk-w50"></div></div></div>
+  </div>
+  <p class="sr-only" role="status">Loading showtimes</p>
+</main>
+<footer class="footer" id="footer"></footer>
+<div id="sticky-root"></div>
+<div id="live" class="sr-only" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
