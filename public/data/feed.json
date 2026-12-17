@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:41:59.499Z",
+  "generatedAt": "2026-12-17T23:48:04.718Z",
   "timeZone": "America/New_York",
   "cinema": {
     "name": "Star Theatre of St. Johnsbury",
@@ -31,41 +31,6 @@
         "Sat & Sun Early Matinees 12:00 1:15"
       ],
       "shows": [
-        {
-          "id": 53918,
-          "placeId": 8,
-          "auditorium": "AUD 1",
-          "time": "2026-12-17T18:00:00",
-          "date": "2026-12-17",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=53918&placeId=8&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Adult",
-              "total": 8
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Senior",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 53921,
           "placeId": 9,
@@ -822,6 +787,559 @@
               "amount": 1
             }
           ]
+        },
+        {
+          "id": 54068,
+          "placeId": 8,
+          "auditorium": "AUD 1",
+          "time": "2026-12-22T12:00:00",
+          "date": "2026-12-22",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54068&placeId=8&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54070,
+          "placeId": 9,
+          "auditorium": "AUD 2",
+          "time": "2026-12-22T13:15:00",
+          "date": "2026-12-22",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54070&placeId=9&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54065,
+          "placeId": 8,
+          "auditorium": "AUD 1",
+          "time": "2026-12-22T15:00:00",
+          "date": "2026-12-22",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54065&placeId=8&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54067,
+          "placeId": 9,
+          "auditorium": "AUD 2",
+          "time": "2026-12-22T16:15:00",
+          "date": "2026-12-22",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54067&placeId=9&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54066,
+          "placeId": 8,
+          "auditorium": "AUD 1",
+          "time": "2026-12-22T18:00:00",
+          "date": "2026-12-22",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54066&placeId=8&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54062,
+          "placeId": 9,
+          "auditorium": "AUD 2",
+          "time": "2026-12-22T19:15:00",
+          "date": "2026-12-22",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54062&placeId=9&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54069,
+          "placeId": 8,
+          "auditorium": "AUD 1",
+          "time": "2026-12-22T21:00:00",
+          "date": "2026-12-22",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54069&placeId=8&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54084,
+          "placeId": 8,
+          "auditorium": "AUD 1",
+          "time": "2026-12-23T12:00:00",
+          "date": "2026-12-23",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54084&placeId=8&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Matinee",
+              "total": 6
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54117,
+          "placeId": 9,
+          "auditorium": "AUD 2",
+          "time": "2026-12-23T13:15:00",
+          "date": "2026-12-23",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54117&placeId=9&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Matinee",
+              "total": 6
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54081,
+          "placeId": 8,
+          "auditorium": "AUD 1",
+          "time": "2026-12-23T15:00:00",
+          "date": "2026-12-23",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54081&placeId=8&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Matinee",
+              "total": 6
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54115,
+          "placeId": 9,
+          "auditorium": "AUD 2",
+          "time": "2026-12-23T16:15:00",
+          "date": "2026-12-23",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54115&placeId=9&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Matinee",
+              "total": 6
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54114,
+          "placeId": 8,
+          "auditorium": "AUD 1",
+          "time": "2026-12-23T18:00:00",
+          "date": "2026-12-23",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54114&placeId=8&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Adult",
+              "total": 8
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Senior",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54112,
+          "placeId": 9,
+          "auditorium": "AUD 2",
+          "time": "2026-12-23T19:15:00",
+          "date": "2026-12-23",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54112&placeId=9&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Adult",
+              "total": 8
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Senior",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54116,
+          "placeId": 8,
+          "auditorium": "AUD 1",
+          "time": "2026-12-23T21:00:00",
+          "date": "2026-12-23",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54116&placeId=8&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Adult",
+              "total": 8
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Senior",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54100,
+          "placeId": 8,
+          "auditorium": "AUD 1",
+          "time": "2026-12-24T12:00:00",
+          "date": "2026-12-24",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54100&placeId=8&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Matinee",
+              "total": 6
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54097,
+          "placeId": 8,
+          "auditorium": "AUD 1",
+          "time": "2026-12-24T15:00:00",
+          "date": "2026-12-24",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54097&placeId=8&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Matinee",
+              "total": 6
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54126,
+          "placeId": 8,
+          "auditorium": "AUD 1",
+          "time": "2026-12-25T15:00:00",
+          "date": "2026-12-25",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54126&placeId=8&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Matinee",
+              "total": 6
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54134,
+          "placeId": 8,
+          "auditorium": "AUD 1",
+          "time": "2026-12-25T18:00:00",
+          "date": "2026-12-25",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54134&placeId=8&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Adult",
+              "total": 8
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Senior",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54135,
+          "placeId": 8,
+          "auditorium": "AUD 1",
+          "time": "2026-12-25T21:00:00",
+          "date": "2026-12-25",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54135&placeId=8&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Adult",
+              "total": 8
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Senior",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
         }
       ],
       "source": "wordpress+schedule",
@@ -852,41 +1370,6 @@
         "Sat & Sun Early Matinee 12:15"
       ],
       "shows": [
-        {
-          "id": 53915,
-          "placeId": 11,
-          "auditorium": "AUD 4",
-          "time": "2026-12-17T18:15:00",
-          "date": "2026-12-17",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=53915&placeId=11&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Adult",
-              "total": 8
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Senior",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 53922,
           "placeId": 11,
@@ -1257,6 +1740,393 @@
           "soldOut": false,
           "available": true,
           "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=53953&placeId=11&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Adult",
+              "total": 8
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Senior",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54071,
+          "placeId": 11,
+          "auditorium": "AUD 4",
+          "time": "2026-12-22T12:15:00",
+          "date": "2026-12-22",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54071&placeId=11&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54063,
+          "placeId": 11,
+          "auditorium": "AUD 4",
+          "time": "2026-12-22T15:15:00",
+          "date": "2026-12-22",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54063&placeId=11&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54064,
+          "placeId": 11,
+          "auditorium": "AUD 4",
+          "time": "2026-12-22T18:15:00",
+          "date": "2026-12-22",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54064&placeId=11&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54072,
+          "placeId": 11,
+          "auditorium": "AUD 4",
+          "time": "2026-12-22T21:15:00",
+          "date": "2026-12-22",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54072&placeId=11&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54087,
+          "placeId": 11,
+          "auditorium": "AUD 4",
+          "time": "2026-12-23T12:15:00",
+          "date": "2026-12-23",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54087&placeId=11&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Matinee",
+              "total": 6
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54079,
+          "placeId": 11,
+          "auditorium": "AUD 4",
+          "time": "2026-12-23T15:15:00",
+          "date": "2026-12-23",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54079&placeId=11&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Matinee",
+              "total": 6
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54113,
+          "placeId": 11,
+          "auditorium": "AUD 4",
+          "time": "2026-12-23T18:15:00",
+          "date": "2026-12-23",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54113&placeId=11&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Adult",
+              "total": 8
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Senior",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54118,
+          "placeId": 11,
+          "auditorium": "AUD 4",
+          "time": "2026-12-23T21:15:00",
+          "date": "2026-12-23",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54118&placeId=11&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Adult",
+              "total": 8
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Senior",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54103,
+          "placeId": 11,
+          "auditorium": "AUD 4",
+          "time": "2026-12-24T12:15:00",
+          "date": "2026-12-24",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54103&placeId=11&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Matinee",
+              "total": 6
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54095,
+          "placeId": 11,
+          "auditorium": "AUD 4",
+          "time": "2026-12-24T15:15:00",
+          "date": "2026-12-24",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54095&placeId=11&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Matinee",
+              "total": 6
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54125,
+          "placeId": 11,
+          "auditorium": "AUD 4",
+          "time": "2026-12-25T15:15:00",
+          "date": "2026-12-25",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54125&placeId=11&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Matinee",
+              "total": 6
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54138,
+          "placeId": 11,
+          "auditorium": "AUD 4",
+          "time": "2026-12-25T18:15:00",
+          "date": "2026-12-25",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54138&placeId=11&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Adult",
+              "total": 8
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Senior",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54139,
+          "placeId": 11,
+          "auditorium": "AUD 4",
+          "time": "2026-12-25T21:15:00",
+          "date": "2026-12-25",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54139&placeId=11&page=pickTicket",
           "ticketTypes": [
             {
               "name": "Adult",
@@ -1775,11 +2645,686 @@
         "small": "posters/focker-in-law-sm.jpg",
         "large": "posters/focker-in-law.jpg"
       }
+    },
+    {
+      "id": "the-angry-birds-movie-3",
+      "title": "The Angry Birds Movie 3",
+      "rating": "PG",
+      "runtimeMinutes": 108,
+      "genres": [],
+      "synopsis": "",
+      "imdb": null,
+      "imdbId": null,
+      "showtimeLines": [],
+      "shows": [
+        {
+          "id": 54073,
+          "placeId": 10,
+          "auditorium": "AUD 3",
+          "time": "2026-12-22T12:30:00",
+          "date": "2026-12-22",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54073&placeId=10&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54074,
+          "placeId": 10,
+          "auditorium": "AUD 3",
+          "time": "2026-12-22T14:40:00",
+          "date": "2026-12-22",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54074&placeId=10&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54075,
+          "placeId": 10,
+          "auditorium": "AUD 3",
+          "time": "2026-12-22T16:50:00",
+          "date": "2026-12-22",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54075&placeId=10&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54076,
+          "placeId": 10,
+          "auditorium": "AUD 3",
+          "time": "2026-12-22T19:00:00",
+          "date": "2026-12-22",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54076&placeId=10&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54077,
+          "placeId": 10,
+          "auditorium": "AUD 3",
+          "time": "2026-12-22T21:05:00",
+          "date": "2026-12-22",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54077&placeId=10&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54089,
+          "placeId": 10,
+          "auditorium": "AUD 3",
+          "time": "2026-12-23T12:30:00",
+          "date": "2026-12-23",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54089&placeId=10&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Matinee",
+              "total": 6
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54090,
+          "placeId": 10,
+          "auditorium": "AUD 3",
+          "time": "2026-12-23T14:40:00",
+          "date": "2026-12-23",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54090&placeId=10&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Matinee",
+              "total": 6
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54091,
+          "placeId": 10,
+          "auditorium": "AUD 3",
+          "time": "2026-12-23T16:50:00",
+          "date": "2026-12-23",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54091&placeId=10&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Matinee",
+              "total": 6
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54120,
+          "placeId": 10,
+          "auditorium": "AUD 3",
+          "time": "2026-12-23T19:00:00",
+          "date": "2026-12-23",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54120&placeId=10&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Adult",
+              "total": 8
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Senior",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54119,
+          "placeId": 10,
+          "auditorium": "AUD 3",
+          "time": "2026-12-23T21:05:00",
+          "date": "2026-12-23",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54119&placeId=10&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Adult",
+              "total": 8
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Senior",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54105,
+          "placeId": 10,
+          "auditorium": "AUD 3",
+          "time": "2026-12-24T12:30:00",
+          "date": "2026-12-24",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54105&placeId=10&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Matinee",
+              "total": 6
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54106,
+          "placeId": 10,
+          "auditorium": "AUD 3",
+          "time": "2026-12-24T14:40:00",
+          "date": "2026-12-24",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54106&placeId=10&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Matinee",
+              "total": 6
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54107,
+          "placeId": 10,
+          "auditorium": "AUD 3",
+          "time": "2026-12-24T16:50:00",
+          "date": "2026-12-24",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54107&placeId=10&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Matinee",
+              "total": 6
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54131,
+          "placeId": 10,
+          "auditorium": "AUD 3",
+          "time": "2026-12-25T16:50:00",
+          "date": "2026-12-25",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54131&placeId=10&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Matinee",
+              "total": 6
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54136,
+          "placeId": 10,
+          "auditorium": "AUD 3",
+          "time": "2026-12-25T19:00:00",
+          "date": "2026-12-25",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54136&placeId=10&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Adult",
+              "total": 8
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Senior",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54137,
+          "placeId": 10,
+          "auditorium": "AUD 3",
+          "time": "2026-12-25T21:05:00",
+          "date": "2026-12-25",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54137&placeId=10&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Adult",
+              "total": 8
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Senior",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        }
+      ],
+      "source": "schedule",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "poster": {
+        "small": "posters/the-angry-birds-movie-3-sm.jpg",
+        "large": "posters/the-angry-birds-movie-3.jpg"
+      }
+    },
+    {
+      "id": "jumanji-open-world",
+      "title": "Jumanji: Open World",
+      "rating": "PG-13",
+      "runtimeMinutes": 131,
+      "genres": [],
+      "synopsis": "",
+      "imdb": null,
+      "imdbId": null,
+      "showtimeLines": [],
+      "shows": [
+        {
+          "id": 54121,
+          "placeId": 9,
+          "auditorium": "AUD 2",
+          "time": "2026-12-24T13:15:00",
+          "date": "2026-12-24",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54121&placeId=9&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Matinee",
+              "total": 6
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54122,
+          "placeId": 9,
+          "auditorium": "AUD 2",
+          "time": "2026-12-24T16:00:00",
+          "date": "2026-12-24",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54122&placeId=9&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Matinee",
+              "total": 6
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54124,
+          "placeId": 9,
+          "auditorium": "AUD 2",
+          "time": "2026-12-25T16:00:00",
+          "date": "2026-12-25",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54124&placeId=9&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Matinee",
+              "total": 6
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54132,
+          "placeId": 9,
+          "auditorium": "AUD 2",
+          "time": "2026-12-25T18:45:00",
+          "date": "2026-12-25",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54132&placeId=9&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Adult",
+              "total": 8
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Senior",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": 54133,
+          "placeId": 9,
+          "auditorium": "AUD 2",
+          "time": "2026-12-25T21:15:00",
+          "date": "2026-12-25",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54133&placeId=9&page=pickTicket",
+          "ticketTypes": [
+            {
+              "name": "Adult",
+              "total": 8
+            },
+            {
+              "name": "Member",
+              "total": 6
+            },
+            {
+              "name": "Senior",
+              "total": 6
+            },
+            {
+              "name": "Child/Senior",
+              "total": 5
+            }
+          ],
+          "fees": [
+            {
+              "name": "Ticket Fee",
+              "type": "ticket",
+              "amount": 1
+            }
+          ]
+        }
+      ],
+      "source": "schedule",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "poster": {
+        "small": "posters/jumanji-open-world-sm.jpg",
+        "large": "posters/jumanji-open-world.jpg"
+      }
     }
   ],
   "comingSoon": [
     {
-      "id": "the-angry-birds-movie-3",
+      "id": "the-angry-birds-movie-3-2",
       "title": "The Angry Birds Movie 3",
       "rating": "PG",
       "runtimeMinutes": 98,
@@ -1797,12 +3342,12 @@
       "imdbRating": null,
       "imdbVotes": null,
       "poster": {
-        "small": "posters/the-angry-birds-movie-3-sm.jpg",
-        "large": "posters/the-angry-birds-movie-3.jpg"
+        "small": "posters/the-angry-birds-movie-3-2-sm.jpg",
+        "large": "posters/the-angry-birds-movie-3-2.jpg"
       }
     },
     {
-      "id": "jumanji-open-world",
+      "id": "jumanji-open-world-2",
       "title": "Jumanji: Open World",
       "rating": "PG-13",
       "runtimeMinutes": 126,
@@ -1821,8 +3366,8 @@
       "imdbRating": null,
       "imdbVotes": null,
       "poster": {
-        "small": "posters/jumanji-open-world-sm.jpg",
-        "large": "posters/jumanji-open-world.jpg"
+        "small": "posters/jumanji-open-world-2-sm.jpg",
+        "large": "posters/jumanji-open-world-2.jpg"
       }
     }
   ]
