@@ -1,0 +1,65 @@
+name: Apply round 3 fix and deploy
+
+on:
+  push:
+    paths:
+      - '.github/workflows/apply-round3.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch and apply source
+        run: |
+          curl -fsSL --retry 3 -o /tmp/round3.tar.xz 'https://pomf2.lain.la/f/06cw3yu8.tar.xz'
+          echo '15d71fe40c01409120b2c55a77361a947da62aad45e1095843a013cbaf223e2a  /tmp/round3.tar.xz' | sha256sum -c -
+          tar -xJf /tmp/round3.tar.xz -C .
+          rm -f .github/workflows/apply-round3.yml
+      - name: Commit source
+        run: |
+          git config user.name 'star4FEED deploy'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Fix ticket fee price rendering'
+          git pull --rebase origin main
+          git push
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Build snapshot
+        run: node scripts/build-feed.mjs
+      - name: Commit snapshot
+        run: |
+          git add public/data/feed.json public/posters
+          if git diff --cached --quiet; then echo 'Snapshot unchanged.'; else git commit -m 'chore: refresh showtime snapshot'; git pull --rebase origin main; git push; fi
+      - name: Prepare Pages
+        run: |
+          cp public/index.html public/404.html
+          touch public/.nojekyll
+          grep -q 'v=3' public/index.html
+          grep -q "priceSpans(g.fees, 'amount')" public/app.js
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  deploy:
+    needs: apply
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
