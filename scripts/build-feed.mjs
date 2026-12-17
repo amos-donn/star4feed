@@ -404,18 +404,25 @@ function rtsPosterForTitle(title, graphics) {
 async function fetchShowInfo(show, queueDelayMs = 40) {
   try {
     const res = await fetchWithTimeout(URLS.showInfo(show.id, show.placeId), {}, 25000);
-    if (!res.ok) return { available: false, ticketTypes: [] };
+    if (!res.ok) return { available: false, ticketTypes: [], fees: [] };
     const data = await res.json();
     if (!data || data.type === 'error' || !Array.isArray(data.Ticket)) {
-      return { available: false, ticketTypes: [] };
+      return { available: false, ticketTypes: [], fees: [] };
     }
     const ticketTypes = data.Ticket.map((t) => ({
       name: String(t.Name || '').trim(),
       total: typeof t.PriceWOTax100 === 'number' && typeof t.Tax100 === 'number' ? (t.PriceWOTax100 + t.Tax100) / 100 : null,
-    })).filter((t) => t.name);
-    return { available: true, ticketTypes };
+    })).filter((t) => t.name && t.total != null);
+    const rtnFees = data.Settings && data.Settings.fees && Array.isArray(data.Settings.fees.rtnFees)
+      ? data.Settings.fees.rtnFees : [];
+    const fees = rtnFees.map((f) => ({
+      name: String(f.name || '').trim(),
+      type: String(f.type || '').trim(),
+      amount: typeof f.amountx100 === 'number' ? f.amountx100 / 100 : null,
+    })).filter((f) => f.name && f.amount != null && f.amount > 0);
+    return { available: true, ticketTypes, fees };
   } catch {
-    return { available: false, ticketTypes: [] };
+    return { available: false, ticketTypes: [], fees: [] };
   } finally {
     if (queueDelayMs) await new Promise((r) => setTimeout(r, queueDelayMs));
   }
@@ -608,6 +615,7 @@ async function main() {
     batch.forEach((s, j) => {
       s.available = infos[j].available;
       s.ticketTypes = infos[j].ticketTypes;
+      s.fees = infos[j].fees;
     });
   }
   for (const f of nowFilms) {
@@ -650,6 +658,7 @@ async function main() {
         available: s.available,
         ticketUrl: s.ticketUrl,
         ticketTypes: s.ticketTypes || [],
+        fees: s.fees || [],
       }));
 
   const stripFilm = (f) => {

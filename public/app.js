@@ -149,6 +149,15 @@
     return Boolean(show && show.ticketUrl && show.available !== false && !show.soldOut);
   }
 
+  function fmtMoney(n) {
+    return '$' + Number(n).toFixed(2);
+  }
+
+  function dayTimeLabel(t, today) {
+    var day = t.date === today ? 'today' : (t.date === addDays(today, 1) ? 'tomorrow' : fmtWeekday(t.date));
+    return day + ', ' + t.label;
+  }
+
   function formatRuntime(min) {
     var m = Math.round(Number(min));
     if (!m || m < 0) return '';
@@ -222,15 +231,16 @@
   }
 
   function metaHtml(film) {
-    var out = '';
-    if (film.rating) out += '<span class="badge">' + esc(film.rating) + '</span>';
+    var head = '';
+    if (film.rating) head += '<span class="badge">' + esc(film.rating) + '</span>';
     if (film.runtimeMinutes) {
-      out += '<span class="meta-part">' + (out ? '<span class="sep" aria-hidden="true">·</span>' : '') +
-        '<span class="meta-text">' + esc(formatRuntime(film.runtimeMinutes)) + '</span></span>';
+      head += (head ? '<span class="sep" aria-hidden="true">·</span>' : '') +
+        '<span class="meta-text">' + esc(formatRuntime(film.runtimeMinutes)) + '</span>';
     }
+    var out = head ? '<span class="meta-head">' + head + '</span>' : '';
     if (film.genres && film.genres.length) {
-      out += '<span class="meta-part">' + (out ? '<span class="sep" aria-hidden="true">·</span>' : '') +
-        '<span class="meta-text">' + esc(film.genres.slice(0, 3).join(' · ')) + '</span></span>';
+      // Keep the dot with the genre before it so a wrapped line never starts with a dot.
+      out += '<span class="meta-genres">' + esc(film.genres.slice(0, 3).join('\u00A0· ')) + '</span>';
     }
     if (!out) return '';
     return '<p class="meta">' + out + '</p>';
@@ -269,23 +279,33 @@
       '<span class="sr-only"> for ' + esc(filmTitle) + ' (opens the cinema\'s ticket page in a new tab)</span></a>';
   }
 
+  function timeLinkHtml(x, film, today) {
+    var t = x.t;
+    if (isBuyable(x.show)) {
+      var aria = 'Buy tickets for ' + t.label + ' ' + relativeDay(t.date, today) + ', ' + film.title +
+        " (opens the cinema's ticket page in a new tab)";
+      return '<a class="ctx-time ctx-link" href="' + esc(x.show.ticketUrl) + '" target="_blank" rel="noopener" aria-label="' + esc(aria) + '">' +
+        esc(t.label) + icon('arrow-up-right', 12) + '</a>';
+    }
+    return '<span class="ctx-time ctx-time--off">' + esc(t.label) + '</span>';
+  }
+
   function nowContextHtml(film, up, today) {
     if (!up.length) {
       return '<p class="row-context"><span class="ctx-quiet">No shows listed</span></p>';
     }
     var todays = up.filter(function (x) { return x.t.date === today; });
     if (todays.length) {
-      var shown = todays.slice(0, 3).map(function (x) { return '<span class="ctx-time">' + esc(x.t.label) + '</span>'; }).join('');
+      var shown = todays.slice(0, 3).map(function (x) { return timeLinkHtml(x, film, today); }).join('');
       var more = todays.length > 3 ? '<span class="ctx-more">+' + (todays.length - 3) + ' more</span>' : '';
       return '<p class="row-context"><span class="ctx-label">Today</span>' + shown + more + '</p>';
     }
     var next = up[0];
     return '<p class="row-context"><span class="ctx-quiet">No shows today</span><span class="ctx-next">Next: ' +
-      esc(relativeDay(next.t.date, today)) + ', ' + esc(next.t.label) + '</span></p>';
+      esc(relativeDay(next.t.date, today)) + ', ' + timeLinkHtml(next, film, today) + '</span></p>';
   }
 
   function nowRowHtml(film, up, today) {
-    var buy = up.filter(function (x) { return isBuyable(x.show); })[0];
     return '<li class="row">' +
       posterHtml(film, 'poster--list', 'small', false) +
       '<div class="row-body">' +
@@ -293,7 +313,6 @@
         metaHtml(film) +
         '<div class="row-actions">' +
           nowContextHtml(film, up, today) +
-          (buy ? buyLinkHtml(buy.show.ticketUrl, film.title) : '') +
         '</div>' +
       '</div>' +
     '</li>';
@@ -344,7 +363,8 @@
     return '<div class="page-header"><h1>Now showing</h1><p class="lede">' + esc(lede) + '</p></div>' +
       '<ul class="movie-list" role="list">' +
       ordered.map(function (x) { return nowRowHtml(x.film, x.up, today); }).join('') +
-      '</ul>';
+      '</ul>' +
+      '<p class="quiet list-note">Times link to the cinema\'s ticket page.</p>';
   }
 
   function renderSoonView() {
@@ -373,6 +393,48 @@
 
   // ---------- movie detail ----------
 
+  function showPricesHtml(items) {
+    var groups = [];
+    var bySig = {};
+    items.forEach(function (x) {
+      var show = x.show;
+      var types = (show.ticketTypes || []).filter(function (t) { return t && t.name && typeof t.total === 'number'; });
+      var fees = (show.fees || []).filter(function (f) { return f && f.name && typeof f.amount === 'number' && f.amount > 0; });
+      if (!types.length && !fees.length) return;
+      var sig = JSON.stringify([
+        types.map(function (t) { return [t.name, t.total]; }),
+        fees.map(function (f) { return [f.name, f.amount]; })
+      ]);
+      var g = bySig[sig];
+      if (!g) {
+        g = { times: [], types: types, fees: fees, feeSig: JSON.stringify(fees.map(function (f) { return [f.name, f.amount]; })) };
+        bySig[sig] = g;
+        groups.push(g);
+      }
+      g.times.push(x.t.label);
+    });
+    if (!groups.length) return '';
+    var multi = groups.length > 1;
+    var sameFees = groups.every(function (g) { return g.feeSig === groups[0].feeSig; });
+    var priceSpans = function (list) {
+      return list.map(function (t) {
+        return '<span class="price-item">' + esc(t.name + ' ' + fmtMoney(t.total)) + '</span>';
+      }).join('\u00A0· ');
+    };
+    var html = '';
+    groups.forEach(function (g) {
+      var parts = [];
+      if (multi) parts.push('<span class="prices-when">' + esc(g.times.join(', ')) + ':</span>');
+      if (g.types.length) parts.push(priceSpans(g.types));
+      if (!sameFees && g.fees.length) parts.push(priceSpans(g.fees));
+      html += '<p class="prices-line">' + parts.join(' ') + '</p>';
+    });
+    if (sameFees && groups[0].fees.length) {
+      html += '<p class="prices-line prices-fee">Fees: ' + priceSpans(groups[0].fees) + '</p>';
+    }
+    return '<div class="prices" aria-label="Ticket prices">' + html + '</div>';
+  }
+
   function dayGroupHtml(date, items, today) {
     var prefix = '';
     if (date === today) prefix = 'Today';
@@ -386,12 +448,14 @@
       var aud = show.auditorium || 'the cinema';
       if (isBuyable(show)) {
         var aria = 'Buy tickets for ' + t.aria + ' on ' + longDate + ' at ' + aud + " (opens the cinema's ticket page in a new tab)";
-        return '<a class="chip" href="' + esc(show.ticketUrl) + '" target="_blank" rel="noopener" aria-label="' + esc(aria) + '">' + esc(t.label) + '</a>';
+        return '<a class="chip" href="' + esc(show.ticketUrl) + '" target="_blank" rel="noopener" aria-label="' + esc(aria) + '">' +
+          esc(t.label) + icon('arrow-up-right', 14) + '</a>';
       }
       var offAria = t.aria + ' on ' + longDate + ' at ' + aud + ' (off sale)';
       return '<span class="chip chip--off" aria-label="' + esc(offAria) + '">' + esc(t.label) + '</span>';
     }).join('');
-    return '<div class="day-group"><h3 class="day-heading">' + heading + '</h3><div class="chips">' + chips + '</div></div>';
+    return '<div class="day-group"><h3 class="day-heading">' + heading + '</h3><div class="chips">' + chips + '</div>' +
+      showPricesHtml(items) + '</div>';
   }
 
   function renderDetailView(found, from) {
@@ -411,7 +475,8 @@
 
     var action = '';
     if (buyUrl) {
-      action = '<a class="btn btn-primary hero-btn" id="hero-buy" href="' + esc(buyUrl) + '" target="_blank" rel="noopener">Buy tickets' + icon('arrow-up-right', 16) +
+      var buyLabel = firstBuy ? ' for ' + esc(dayTimeLabel(firstBuy.t, today)) : '';
+      action = '<a class="btn btn-primary hero-btn" id="hero-buy" href="' + esc(buyUrl) + '" target="_blank" rel="noopener">Buy tickets' + buyLabel + icon('arrow-up-right', 16) +
         '<span class="sr-only"> (opens the cinema\'s ticket page in a new tab)</span></a>' +
         '<p class="quiet hero-note">Ticket sales are handled by the cinema.</p>';
     } else if (isNow && up.length) {
@@ -611,8 +676,8 @@
     var heroBtn = main.querySelector('#hero-buy');
     if (!heroBtn || !('IntersectionObserver' in window)) { stickyRoot.innerHTML = ''; return; }
     stickyRoot.innerHTML = '<div class="sticky-bar" id="sticky-bar" data-visible="false">' +
-      '<a class="btn btn-primary btn-block" href="' + esc(heroBtn.getAttribute('href')) + '" target="_blank" rel="noopener">Buy tickets' + icon('arrow-up-right', 16) +
-      '<span class="sr-only"> (opens the cinema\'s ticket page in a new tab)</span></a></div>';
+      '<a class="btn btn-primary btn-block" href="' + esc(heroBtn.getAttribute('href')) + '" target="_blank" rel="noopener">' +
+      heroBtn.innerHTML + '</a></div>';
     var bar = document.getElementById('sticky-bar');
     stickyObserver = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {

@@ -213,8 +213,8 @@ main:focus { outline: none; }
   align-items: center;
   justify-content: center;
   gap: 8px;
-  height: 44px;
-  padding: 0 20px;
+  min-height: 44px;
+  padding: 10px 20px;
   border-radius: 4px;
   border: 1px solid transparent;
   font-family: var(--sans);
@@ -370,14 +370,15 @@ main:focus { outline: none; }
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 4px 6px;
+  gap: 4px 12px;
   margin: 8px 0 0;
   font-size: 14px;
   line-height: 20px;
   color: var(--text-secondary);
 }
 .meta .sep { color: var(--text-tertiary); }
-.meta-part { display: inline-flex; align-items: center; gap: 6px; }
+.meta-head { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.meta-genres { min-width: 0; color: var(--text-secondary); }
 .meta-text { color: var(--text-secondary); }
 
 .badge {
@@ -417,8 +418,31 @@ main:focus { outline: none; }
 }
 .ctx-label { color: var(--text-tertiary); }
 .ctx-time { color: var(--text); white-space: nowrap; }
+.ctx-time--off { color: var(--text-secondary); }
+.ctx-link {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 1px;
+  text-decoration: underline;
+  text-decoration-color: var(--hairline-strong);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  transition: color 140ms ease-out, text-decoration-color 140ms ease-out;
+}
+.ctx-link .icon { color: var(--text-tertiary); transition: color 140ms ease-out; }
+.ctx-link:hover { color: var(--accent); text-decoration-color: var(--accent); }
+.ctx-link:hover .icon { color: var(--accent); }
+.ctx-link::after {
+  content: "";
+  position: absolute;
+  inset: -12px 0;
+}
 .ctx-more, .ctx-quiet { color: var(--text-tertiary); }
 .ctx-next { color: var(--text-secondary); }
+.ctx-next .ctx-link { color: var(--text); }
+.ctx-next .ctx-link:hover { color: var(--accent); }
 
 .row-buy {
   position: relative;
@@ -434,7 +458,7 @@ main:focus { outline: none; }
   line-height: 20px;
   color: var(--text-secondary);
 }
-.list-note { margin: 0; padding: 20px 0 0; border-top: 1px solid var(--hairline); }
+.list-note { margin: 4px 0 0; padding-bottom: 8px; }
 
 /* ---------- quiet notes ---------- */
 
@@ -534,9 +558,11 @@ main:focus { outline: none; }
   margin-top: 8px;
 }
 .chip {
+  position: relative;
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 4px;
   height: 36px;
   padding: 0 12px;
   border-radius: 3px;
@@ -551,8 +577,26 @@ main:focus { outline: none; }
   white-space: nowrap;
   transition: background-color 140ms ease-out, color 140ms ease-out;
 }
+a.chip { padding-right: 9px; }
+a.chip .icon { color: var(--text-secondary); transition: color 140ms ease-out; }
+a.chip::after { content: ""; position: absolute; inset: -4px 0; z-index: 1; }
 a.chip:hover { text-decoration: underline; text-underline-offset: 3px; }
+a.chip:hover .icon, a.chip:focus-visible .icon { color: var(--accent); }
+a.chip:active { background: var(--hairline); }
 .chip--off { color: var(--text-secondary); }
+
+.prices { margin-top: 10px; }
+.prices-line {
+  margin: 0;
+  font-size: 12px;
+  line-height: 18px;
+  color: var(--text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+.prices-line + .prices-line { margin-top: 2px; }
+.prices-when { color: var(--text); white-space: nowrap; }
+.price-item { white-space: nowrap; }
+.prices-fee { color: var(--text-tertiary); }
 .showtimes-note { margin-top: 20px; }
 
 /* ---------- states ---------- */
