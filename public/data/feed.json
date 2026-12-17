@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:12:33.090Z",
+  "generatedAt": "2026-12-17T21:22:09.145Z",
   "timeZone": "America/New_York",
   "cinema": {
     "name": "Star Theatre of St. Johnsbury",
@@ -31,37 +31,6 @@
         "Sat & Sun Early Matinees 12:00 1:15"
       ],
       "shows": [
-        {
-          "id": 53920,
-          "placeId": 9,
-          "auditorium": "AUD 2",
-          "time": "2026-12-17T16:15:00",
-          "date": "2026-12-17",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=53920&placeId=9&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 53918,
           "placeId": 8,
@@ -1341,37 +1310,6 @@
         "Fri & Sat Late Show 9:15"
       ],
       "shows": [
-        {
-          "id": 54040,
-          "placeId": 10,
-          "auditorium": "AUD 3",
-          "time": "2026-12-17T16:15:00",
-          "date": "2026-12-17",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54040&placeId=10&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 54042,
           "placeId": 10,
