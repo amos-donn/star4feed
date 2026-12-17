@@ -1,0 +1,46 @@
+== dns
+dns_rc=2
+== imdb html browser headers
+status=202 size=1997
+-rw-r--r-- 1 runner runner 1997 Dec 17 21:05 /tmp/imdb.html
+== imdb html plain
+status=403 size=118
+== graphql api
+status=403 size=919
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML><HEAD><META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=iso-8859-1">
+<TITLE>ERROR: The request could not be satisfied</TITLE>
+</HEAD><BODY>
+<H1>403 ERROR</H1>
+<H2>The request could not be satisfied.</H2>
+<HR noshade size="1px">
+Request blocked.
+We can't connect to the server for t
+== graphql caching
+status=403 size=919
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML><HEAD><META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=iso-8859-1">
+<TITLE>ERROR: The request could not be satisfied</TITLE>
+</HEAD><BODY>
+<H1>403 ERROR</H1>
+<H2>The request could not be satisfied.</H2>
+<HR noshade size="1px">
+Request blocked.
+We can't connect to the server for t
+== imdbapi.dev
+curl: (6) Could not resolve host: api.imdbapi.dev
+status=000 size=0
+head: cannot open '/tmp/i.out' for reading: No such file or directory
+
+== imdbapi.dev batch
+curl: (6) Could not resolve host: api.imdbapi.dev
+status=000 size=0
+head: cannot open '/tmp/i2.out' for reading: No such file or directory
+
+== agregarr
+[{"imdbId":"tt21357150","rating":null,"votes":null},{"imdbId":"tt34966140","rating":6.3,"votes":10464}]
+status=200
+== fmdb
+{"ok":false,"error_message":"SERVER_FAILURE_25"}
+status=400
+
