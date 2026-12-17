@@ -109,6 +109,16 @@
     return new Intl.DateTimeFormat('en-US', { timeZone: 'UTC', month: 'short', year: 'numeric' }).format(new Date(Date.UTC(p.y, p.m - 1, p.d, 12)));
   }
 
+  function fmtDayYear(dateStr) {
+    var p = dateParts(dateStr);
+    if (!p) return dateStr;
+    return new Intl.DateTimeFormat('en-US', { timeZone: 'UTC', month: 'short', day: 'numeric', year: 'numeric' }).format(new Date(Date.UTC(p.y, p.m - 1, p.d, 12)));
+  }
+
+  function fmtVotes(n) {
+    return Number(n).toLocaleString('en-US');
+  }
+
   function fmtClock(iso) {
     return new Intl.DateTimeFormat('en-US', { timeZone: tzName(), hour: 'numeric', minute: '2-digit' }).format(new Date(iso));
   }
@@ -244,6 +254,50 @@
     }
     if (!out) return '';
     return '<p class="meta">' + out + '</p>';
+  }
+
+  var STAR_PATH = 'M10 2.7l2.26 4.58 5.06.74-3.66 3.57.86 5.04L10 14.24l-4.52 2.39.86-5.04L2.68 8.02l5.06-.74L10 2.7Z';
+
+  function starSvg(filled) {
+    return '<svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="' + STAR_PATH + '" fill="' + (filled ? 'currentColor' : 'none') +
+      '" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>';
+  }
+
+  function starsHtml(rating10) {
+    var v = rating10 / 2;
+    var rounded = Math.round(v * 2) / 2;
+    var full = Math.floor(rounded);
+    var half = rounded - full >= 0.5;
+    var html = '';
+    for (var i = 0; i < 5; i++) {
+      if (i < full) html += '<span class="star star--full">' + starSvg(true) + '</span>';
+      else if (i === full && half) html += '<span class="star star--half">' + starSvg(false) + '<span class="star-fill">' + starSvg(true) + '</span></span>';
+      else html += '<span class="star">' + starSvg(false) + '</span>';
+    }
+    var label = (Math.round(v * 10) / 10).toFixed(1) + ' out of 5 stars';
+    return '<span class="stars" role="img" aria-label="' + esc(label) + '">' + html + '</span>';
+  }
+
+  function imdbInfoHtml(film) {
+    if (!film || !film.imdb) return '';
+    var url = film.imdb;
+    var hasRating = typeof film.imdbRating === 'number' && film.imdbRating > 0 &&
+      typeof film.imdbVotes === 'number' && film.imdbVotes > 0;
+    if (!hasRating) {
+      return '<p class="imdb-line"><a class="imdb-link imdb-link--plain" href="' + esc(url) + '" target="_blank" rel="noopener">View on IMDb' +
+        icon('arrow-up-right', 14) + '<span class="sr-only"> for ' + esc(film.title) + ' (opens in a new tab)</span></a></p>';
+    }
+    var score5 = (Math.round(film.imdbRating * 5) / 10).toFixed(1);
+    var votes = fmtVotes(film.imdbVotes);
+    var aria = 'IMDb page for ' + film.title + ': ' + score5 + ' out of 5 stars, ' + votes + ' votes on IMDb (opens in a new tab)';
+    var html = '<p class="imdb-line"><a class="imdb-link" href="' + esc(url) + '" target="_blank" rel="noopener" aria-label="' + esc(aria) + '">' +
+      starsHtml(film.imdbRating) +
+      '<span class="imdb-score">' + esc(score5 + '/5') + '</span>' +
+      '<span class="imdb-votes">' + esc(votes + ' votes') + '</span>' +
+      icon('arrow-up-right', 14) + '</a></p>';
+    var asOf = state.feed && state.feed.imdbRatingsAsOf;
+    if (asOf) html += '<p class="quiet imdb-asof">IMDb rating as of ' + esc(fmtDayYear(asOf)) + '.</p>';
+    return html;
   }
 
   function dataStampHtml() {
@@ -492,7 +546,7 @@
       '<div class="detail-hero">' +
         posterHtml(film, 'poster--lg', 'large', true) +
         '<div class="hero-main">' +
-          '<div class="hero-text"><h1 class="detail-title">' + esc(film.title) + '</h1>' + metaHtml(film) + releaseLine + '</div>' +
+          '<div class="hero-text"><h1 class="detail-title">' + esc(film.title) + '</h1>' + metaHtml(film) + releaseLine + imdbInfoHtml(film) + '</div>' +
           '<div class="hero-action">' + action + '</div>' +
         '</div>' +
       '</div>';

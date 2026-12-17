@@ -4,9 +4,10 @@
 // caches posters, and writes public/data/feed.json for the static frontend.
 // No API keys, no browser, no Origin header (scheduleV1 returns 403 with Origin).
 
-import { mkdir, writeFile, readdir, unlink, rename } from 'node:fs/promises';
+import { mkdir, writeFile, readFile, readdir, unlink, rename } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { gunzipSync } from 'node:zlib';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT_DIR = path.join(ROOT, 'public');
@@ -31,6 +32,7 @@ const URLS = {
   showInfo: (id, place) =>
     `https://18015.formovietickets.com/app/rtsappdata/showinfo.json?scheduleId=${encodeURIComponent(id)}&placeId=${encodeURIComponent(place)}`,
   rtsPoster: (hash) => `https://app.formovietickets.com/schedules/graphics/${hash}_200_300_85.jpg`,
+  imdbRatings: 'https://datasets.imdbws.com/title.ratings.tsv.gz',
   ticketLink: (showId, placeId) =>
     `https://app.formovietickets.com/?chain=independent&rtn=18015&showId=${encodeURIComponent(showId)}&placeId=${encodeURIComponent(placeId)}&page=pickTicket`,
 };
@@ -193,7 +195,11 @@ function parseMovieModule(mod) {
     return null; // page heading or date-range module, not a film
   }
 
-  const imdbMatch = /href="(https:\/\/(?:www\.)?imdb\.com\/title\/[^"]+)"/.exec(mod);
+  // Take the IMDb link from this film's own heading module, so remakes and
+  // same-title films never get matched to the wrong title page.
+  const imdbMatch = /href="([^"]*imdb\.com\/title\/tt\d+[^"]*)"/.exec(mod);
+  const imdbIdMatch = imdbMatch ? /imdb\.com\/title\/(tt\d+)/.exec(decodeEntities(imdbMatch[1])) : null;
+  const imdbId = imdbIdMatch ? imdbIdMatch[1] : null;
   const firstParagraph = sub.indexOf('<p');
   const showtimeHtml = firstParagraph > 0 ? sub.slice(0, firstParagraph) : '';
   const showtimeLines = cleanText(showtimeHtml)
@@ -225,7 +231,8 @@ function parseMovieModule(mod) {
 
   return {
     title,
-    imdb: imdbMatch ? decodeEntities(imdbMatch[1]) : null,
+    imdb: imdbId ? `https://www.imdb.com/title/${imdbId}/` : null,
+    imdbId,
     showtimeLines,
     dateText,
     genres: genresRaw
@@ -495,6 +502,99 @@ async function resolvePosters(films) {
   }
 }
 
+// ---------- IMDb ratings ----------
+
+// Fetches IMDb's public title ratings dataset once per UTC day. The dataset is
+// published by IMDb at datasets.imdbws.com and updated daily. Runs later in the
+// same day reuse the dated values already in the committed snapshot, so the
+// numbers on the site always carry their as-of date.
+async function attachImdbRatings(films) {
+  const wanted = [...new Set(films.map((f) => f.imdbId).filter(Boolean))];
+  const todayUtc = new Date().toISOString().slice(0, 10);
+  let prev = null;
+  try {
+    prev = JSON.parse(await readFile(path.join(DATA_DIR, 'feed.json'), 'utf8'));
+  } catch {
+    prev = null;
+  }
+  const prevMap = new Map();
+  const prevAsOf = prev && typeof prev.imdbRatingsAsOf === 'string' ? prev.imdbRatingsAsOf : null;
+  if (prev) {
+    for (const f of [...(prev.nowPlaying || []), ...(prev.comingSoon || [])]) {
+      if (!f || !f.imdbId) continue;
+      prevMap.set(f.imdbId, {
+        rating: typeof f.imdbRating === 'number' && f.imdbRating > 0 ? f.imdbRating : null,
+        votes: typeof f.imdbVotes === 'number' && f.imdbVotes > 0 ? f.imdbVotes : null,
+      });
+    }
+  }
+  const prevCovers = Boolean(prevAsOf) && wanted.every((id) => prevMap.has(id));
+  let map = new Map();
+  let asOf = null;
+  let fetched = false;
+  const usePrev = () => {
+    if (!prevAsOf) return false;
+    map = new Map();
+    for (const id of wanted) {
+      const v = prevMap.get(id);
+      if (v && typeof v.rating === 'number' && typeof v.votes === 'number') map.set(id, v);
+    }
+    asOf = prevAsOf;
+    return true;
+  };
+  if (prevAsOf === todayUtc && prevCovers) {
+    usePrev();
+  } else {
+    try {
+      console.log('[snapshot] fetching IMDb ratings dataset...');
+      const res = await fetchWithTimeout(URLS.imdbRatings, { Accept: 'application/gzip, application/octet-stream' }, 60000);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const buf = Buffer.from(await res.arrayBuffer());
+      if (buf.length < 100000) throw new Error('file too small');
+      const lastMod = res.headers.get('last-modified');
+      const lmDate = lastMod && !Number.isNaN(Date.parse(lastMod)) ? new Date(lastMod).toISOString().slice(0, 10) : null;
+      const runDate = res.headers.get('x-amz-meta-run-date');
+      asOf = lmDate || (runDate && /^\d{4}-\d{2}-\d{2}$/.test(runDate) ? runDate : todayUtc);
+      const want = new Set(wanted);
+      const text = gunzipSync(buf).toString('utf8');
+      const lines = text.split('\n');
+      for (let i = 1; i < lines.length; i++) {
+        const line = lines[i];
+        if (!line) continue;
+        const t1 = line.indexOf('\t');
+        if (t1 < 3) continue;
+        const id = line.slice(0, t1);
+        if (!want.has(id)) continue;
+        const t2 = line.indexOf('\t', t1 + 1);
+        if (t2 < 0) continue;
+        const rating = Number(line.slice(t1 + 1, t2));
+        const votes = Number(line.slice(t2 + 1));
+        if (Number.isFinite(rating) && rating > 0 && Number.isFinite(votes) && votes > 0) {
+          map.set(id, { rating, votes: Math.round(votes) });
+        }
+      }
+      fetched = true;
+    } catch (err) {
+      console.warn(`[snapshot] IMDb ratings fetch failed: ${err.message}`);
+      if (!usePrev()) {
+        map = new Map();
+        asOf = null;
+      }
+    }
+  }
+  for (const f of films) {
+    const r = f.imdbId ? map.get(f.imdbId) : null;
+    f.imdbRating = r ? r.rating : null;
+    f.imdbVotes = r ? r.votes : null;
+  }
+  return {
+    wanted: wanted.length,
+    matched: films.filter((f) => typeof f.imdbRating === 'number').length,
+    asOf,
+    fetched,
+  };
+}
+
 // ---------- main ----------
 
 async function main() {
@@ -575,6 +675,7 @@ async function main() {
       genres: mv.genres || [],
       synopsis: mv.synopsis || '',
       imdb: mv.imdb || null,
+      imdbId: mv.imdbId || null,
       showtimeLines: mv.showtimeLines || [],
       _posterSources: posterSources,
       _posterSourcesAlt: mv.posterSources && rtsPoster ? rtsPoster : null,
@@ -597,6 +698,7 @@ async function main() {
       genres: [],
       synopsis: cleanText(rts.synopsis || ''),
       imdb: null,
+      imdbId: null,
       showtimeLines: [],
       _posterSources: rtsPosterForTitle(rts, location.Graphics),
       _posterSourcesAlt: null,
@@ -633,6 +735,7 @@ async function main() {
     genres: mv.genres || [],
     synopsis: mv.synopsis || '',
     imdb: mv.imdb || null,
+    imdbId: mv.imdbId || null,
     releaseDate: mv.release ? mv.release.date : null,
     releasePrecision: mv.release ? mv.release.precision : null,
     _posterSources: mv.posterSources || null,
@@ -640,8 +743,17 @@ async function main() {
     saleOpen: false,
   }));
 
+  // IMDb ratings and vote counts come from IMDb's public title ratings dataset
+  // (datasets.imdbws.com), which IMDb updates once a day. The dataset is fetched
+  // on the first run of each UTC day; later runs reuse the dated values already
+  // in the previous snapshot. If a new title appears or the day changes, it is
+  // fetched again.
+  const allFilms = [...nowFilms, ...comingSoon];
+  const rated = await attachImdbRatings(allFilms);
+  console.log(`[snapshot] IMDb ratings: matched=${rated.matched}/${rated.wanted}, asOf=${rated.asOf || 'none'}`);
+
   // Cache posters for every film.
-  await resolvePosters([...nowFilms, ...comingSoon]);
+  await resolvePosters(allFilms);
 
   // Sort shows again after decoration and strip internal fields.
   const cleanShows = (shows) =>
@@ -677,6 +789,7 @@ async function main() {
       ticketHome: CINEMA.ticketHome,
     },
     rangeText: nowPlayingWp.rangeText || null,
+    imdbRatingsAsOf: rated.asOf || null,
     nowPlaying: nowFilms.map(stripFilm),
     comingSoon: comingSoon.map(stripFilm),
   };

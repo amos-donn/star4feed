@@ -513,6 +513,48 @@ main:focus { outline: none; }
 }
 .detail-hero .meta { margin-top: 12px; }
 .hero-note { margin-top: 12px; }
+
+.imdb-line { margin: 4px 0 0; }
+.imdb-link {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2px 5px;
+  min-height: 44px;
+  font-family: var(--sans);
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: color 140ms ease-out;
+}
+.imdb-link--plain { font-weight: 500; }
+.imdb-link:hover, .imdb-link:focus-visible { color: var(--text); }
+.imdb-link .icon { color: var(--text-tertiary); transition: color 140ms ease-out; }
+.imdb-link:hover .icon, .imdb-link:focus-visible .icon { color: var(--accent); }
+.imdb-link:hover .imdb-score, .imdb-link:focus-visible .imdb-score {
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 3px;
+}
+.stars { display: inline-flex; align-items: center; gap: 1px; color: var(--text-tertiary); }
+.star { position: relative; display: inline-flex; width: 13px; height: 13px; }
+.star svg { display: block; width: 13px; height: 13px; }
+.star--full { color: var(--accent); }
+.star--half { color: var(--text-tertiary); }
+.star-fill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 50%;
+  overflow: hidden;
+  color: var(--accent);
+}
+.star-fill svg { position: absolute; left: 0; top: 0; width: 13px; height: 13px; }
+.imdb-score { color: var(--text); font-weight: 500; font-variant-numeric: tabular-nums; }
+.imdb-votes { color: var(--text-secondary); font-variant-numeric: tabular-nums; }
+.quiet.imdb-asof { margin: -4px 0 0; }
 .quiet-strong { color: var(--text-secondary); }
 
 .section {
