@@ -1,0 +1,72 @@
+name: Revert favicon and deploy
+
+on:
+  push:
+    paths:
+      - '.github/workflows/apply-revert.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch and apply source
+        run: |
+          curl -fsSL --retry 3 -o /tmp/round7.tar.xz 'https://pomf2.lain.la/f/f32frabq.tar.xz'
+          echo 'ded2405883b7ced72ab1a53123ea5c590bf69c7892d0ffb9612056dbd18b02a2  /tmp/round7.tar.xz' | sha256sum -c -
+          tar -xJf /tmp/round7.tar.xz -C .
+          rm -f .github/workflows/apply-revert.yml
+          rm -f public/favicon.ico public/favicon-16x16.png public/favicon-32x32.png public/apple-touch-icon.png public/icon-192.png public/icon-512.png public/site.webmanifest
+      - name: Commit source
+        run: |
+          git config user.name 'star4FEED deploy'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Restore red square favicon and remove star icon files'
+          git pull --rebase origin main
+          git push
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Build snapshot
+        run: node scripts/build-feed.mjs
+      - name: Commit snapshot
+        run: |
+          git add -A public/data/feed.json public/posters
+          if git diff --cached --quiet; then echo 'Snapshot unchanged.'; else git commit -m 'chore: update showtime and IMDb snapshot'; git pull --rebase origin main; git push; fi
+      - name: Prepare Pages
+        run: |
+          cp public/index.html public/404.html
+          touch public/.nojekyll
+          grep -q 'href="favicon.svg?v=3"' public/index.html
+          grep -q '<rect width="32" height="32" fill="#A32B22"/>' public/favicon.svg
+          ! grep -q 'theme-color' public/index.html
+          ! grep -q 'theme-color' public/app.js
+          ! grep -q 'site.webmanifest' public/index.html
+          test ! -f public/favicon.ico
+          test ! -f public/apple-touch-icon.png
+          test ! -f public/site.webmanifest
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  deploy:
+    needs: apply
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
