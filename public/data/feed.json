@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:03:34.743Z",
+  "generatedAt": "2026-12-17T21:12:33.090Z",
   "timeZone": "America/New_York",
   "cinema": {
     "name": "Star Theatre of St. Johnsbury",
@@ -9,6 +9,7 @@
     "ticketHome": "https://app.formovietickets.com/?chain=independent&rtn=18015"
   },
   "rangeText": "Thursday 12/17 thru Monday 12/21",
+  "imdbRatingsAsOf": "2026-12-17",
   "nowPlaying": [
     {
       "id": "avengers-doomsday",
@@ -21,7 +22,8 @@
         "Action/Adventure"
       ],
       "synopsis": "Heroes from three different worlds must unite when they're thrust together to confront a catastrophic danger that could destroy everything they know.",
-      "imdb": "https://www.imdb.com/title/tt21357150/?ref_=nv_sr_srsg_0_tt_7_nm_0_in_0_q_avengers%20doomsday",
+      "imdb": "https://www.imdb.com/title/tt21357150/",
+      "imdbId": "tt21357150",
       "showtimeLines": [
         "pp-sub-heading\">",
         "Daily 3:00 4:15 6:00 7:15",
@@ -854,6 +856,8 @@
         }
       ],
       "source": "wordpress+schedule",
+      "imdbRating": null,
+      "imdbVotes": null,
       "poster": {
         "small": "posters/avengers-doomsday-sm.jpg",
         "large": "posters/avengers-doomsday.jpg"
@@ -870,7 +874,8 @@
         "Epic"
       ],
       "synopsis": "Emperor Paul Atreides faces the fallout from his ascent to power as political plots and a galaxy-wide holy war endanger the future only he can see.",
-      "imdb": "https://www.imdb.com/title/tt31378509/?ref_=nv_sr_srsg_0_tt_7_nm_0_in_0_q_dune%20part%20three",
+      "imdb": "https://www.imdb.com/title/tt31378509/",
+      "imdbId": "tt31378509",
       "showtimeLines": [
         "pp-sub-heading\">",
         "Daily 3:15 6:15",
@@ -1311,6 +1316,8 @@
         }
       ],
       "source": "wordpress+schedule",
+      "imdbRating": 8,
+      "imdbVotes": 12164,
       "poster": {
         "small": "posters/dune-part-three-sm.jpg",
         "large": "posters/dune-part-three.jpg"
@@ -1326,7 +1333,8 @@
         "Dark Comedy"
       ],
       "synopsis": "Stranded in a crumbling New Jersey mall and cut off from the North Pole, Santa Claus is trapped dishing out violent justice to a ruthless Crime Lord and his henchmen overrunning the town's mall.",
-      "imdb": "https://www.imdb.com/title/tt32432428/?ref_=nv_sr_srsg_0_tt_8_nm_0_in_0_q_violent%20night%202",
+      "imdb": "https://www.imdb.com/title/tt32432428/",
+      "imdbId": "tt32432428",
       "showtimeLines": [
         "pp-sub-heading\">",
         "Daily 4:15",
@@ -1560,6 +1568,8 @@
         }
       ],
       "source": "wordpress+schedule",
+      "imdbRating": 6.4,
+      "imdbVotes": 5070,
       "poster": {
         "small": "posters/violent-night-2-sm.jpg",
         "large": "posters/violent-night-2.jpg"
@@ -1574,7 +1584,8 @@
         "Comedy"
       ],
       "synopsis": "A young man named Henry, son of Greg and Pam Focker, faces family chaos when he decides to marry a strong-willed woman who appears to be his complete mismatch.",
-      "imdb": "https://www.imdb.com/title/tt34966140/?ref_=nv_sr_srsg_0_tt_6_nm_1_in_0_q_focker%20in%20law",
+      "imdb": "https://www.imdb.com/title/tt34966140/",
+      "imdbId": "tt34966140",
       "showtimeLines": [
         "pp-sub-heading\">",
         "Daily 7:00",
@@ -1820,6 +1831,8 @@
         }
       ],
       "source": "wordpress+schedule",
+      "imdbRating": 6.3,
+      "imdbVotes": 10701,
       "poster": {
         "small": "posters/focker-in-law-sm.jpg",
         "large": "posters/focker-in-law.jpg"
@@ -1837,11 +1850,14 @@
         "Family"
       ],
       "synopsis": "Red faces his greatest challenge yet, which is being a dad - and also saving the world.",
-      "imdb": "https://www.imdb.com/title/tt32557122/?ref_=nv_sr_srsg_0_tt_8_nm_0_in_0_q_angry%20birds%203",
+      "imdb": "https://www.imdb.com/title/tt32557122/",
+      "imdbId": "tt32557122",
       "releaseDate": "2026-12-22",
       "releasePrecision": "day",
       "shows": [],
       "saleOpen": false,
+      "imdbRating": null,
+      "imdbVotes": null,
       "poster": {
         "small": "posters/the-angry-birds-movie-3-sm.jpg",
         "large": "posters/the-angry-birds-movie-3.jpg"
@@ -1858,11 +1874,14 @@
         "Jungle Adventure"
       ],
       "synopsis": "The players have escaped the ever-changing jungles of Jumanji, but this time the game breaks free of its console, unleashing chaos into our world.",
-      "imdb": "https://www.imdb.com/title/tt26735127/?ref_=nv_sr_srsg_0_tt_8_nm_0_in_0_q_JUMANJI",
+      "imdb": "https://www.imdb.com/title/tt26735127/",
+      "imdbId": "tt26735127",
       "releaseDate": "2026-12-24",
       "releasePrecision": "day",
       "shows": [],
       "saleOpen": false,
+      "imdbRating": null,
+      "imdbVotes": null,
       "poster": {
         "small": "posters/jumanji-open-world-sm.jpg",
         "large": "posters/jumanji-open-world.jpg"
