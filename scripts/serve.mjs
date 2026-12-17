@@ -38,6 +38,7 @@ const server = http.createServer(async (req, res) => {
       const info = await stat(target);
       if (info.isDirectory()) target = path.join(target, 'index.html');
     } catch {
+      // App route (no file extension) -> index.html
       if (!path.extname(rel)) target = path.join(ROOT, 'index.html');
     }
     let body;
