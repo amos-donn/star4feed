@@ -685,8 +685,6 @@
       root.classList.remove('theme-fade');
     }
     root.setAttribute('data-theme', theme);
-    var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', theme === 'dark' ? '#121211' : '#FBFAF8');
   }
 
   function renderThemeToggle() {
