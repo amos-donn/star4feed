@@ -416,21 +416,21 @@
     if (!groups.length) return '';
     var multi = groups.length > 1;
     var sameFees = groups.every(function (g) { return g.feeSig === groups[0].feeSig; });
-    var priceSpans = function (list) {
+    var priceSpans = function (list, key) {
       return list.map(function (t) {
-        return '<span class="price-item">' + esc(t.name + ' ' + fmtMoney(t.total)) + '</span>';
+        return '<span class="price-item">' + esc(t.name + ' ' + fmtMoney(t[key])) + '</span>';
       }).join('\u00A0· ');
     };
     var html = '';
     groups.forEach(function (g) {
       var parts = [];
       if (multi) parts.push('<span class="prices-when">' + esc(g.times.join(', ')) + ':</span>');
-      if (g.types.length) parts.push(priceSpans(g.types));
-      if (!sameFees && g.fees.length) parts.push(priceSpans(g.fees));
+      if (g.types.length) parts.push(priceSpans(g.types, 'total'));
+      if (!sameFees && g.fees.length) parts.push(priceSpans(g.fees, 'amount'));
       html += '<p class="prices-line">' + parts.join(' ') + '</p>';
     });
     if (sameFees && groups[0].fees.length) {
-      html += '<p class="prices-line prices-fee">Fees: ' + priceSpans(groups[0].fees) + '</p>';
+      html += '<p class="prices-line prices-fee">Fees: ' + priceSpans(groups[0].fees, 'amount') + '</p>';
     }
     return '<div class="prices" aria-label="Ticket prices">' + html + '</div>';
   }
