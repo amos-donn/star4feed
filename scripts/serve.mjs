@@ -28,6 +28,9 @@ const server = http.createServer(async (req, res) => {
   try {
     const url = new URL(req.url, `http://${req.headers.host || 'localhost'}`);
     let rel = decodeURIComponent(url.pathname);
+    // The site is built with <base href="/star4feed/"> for GitHub Pages.
+    if (rel === '/star4feed') rel = '/';
+    if (rel.startsWith('/star4feed/')) rel = rel.slice('/star4feed'.length);
     if (rel.endsWith('/')) rel += 'index.html';
     const file = path.normalize(path.join(ROOT, rel));
     if (!file.startsWith(ROOT)) {
