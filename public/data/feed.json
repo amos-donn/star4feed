@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T23:48:04.718Z",
+  "generatedAt": "2026-12-18T04:14:34.626Z",
   "timeZone": "America/New_York",
   "cinema": {
     "name": "Star Theatre of St. Johnsbury",
@@ -31,41 +31,6 @@
         "Sat & Sun Early Matinees 12:00 1:15"
       ],
       "shows": [
-        {
-          "id": 53921,
-          "placeId": 9,
-          "auditorium": "AUD 2",
-          "time": "2026-12-17T19:15:00",
-          "date": "2026-12-17",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=53921&placeId=9&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Adult",
-              "total": 8
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Senior",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 53925,
           "placeId": 8,
@@ -1343,8 +1308,8 @@
         }
       ],
       "source": "wordpress+schedule",
-      "imdbRating": null,
-      "imdbVotes": null,
+      "imdbRating": 7.1,
+      "imdbVotes": 31342,
       "poster": {
         "small": "posters/avengers-doomsday-sm.jpg",
         "large": "posters/avengers-doomsday.jpg"
@@ -2155,8 +2120,8 @@
         }
       ],
       "source": "wordpress+schedule",
-      "imdbRating": 8,
-      "imdbVotes": 12164,
+      "imdbRating": 7.9,
+      "imdbVotes": 17009,
       "poster": {
         "small": "posters/dune-part-three-sm.jpg",
         "large": "posters/dune-part-three.jpg"
@@ -2377,7 +2342,7 @@
       ],
       "source": "wordpress+schedule",
       "imdbRating": 6.4,
-      "imdbVotes": 5070,
+      "imdbVotes": 5162,
       "poster": {
         "small": "posters/violent-night-2-sm.jpg",
         "large": "posters/violent-night-2.jpg"
@@ -2400,41 +2365,6 @@
         "Sat & Sun Early Matinee 1:30"
       ],
       "shows": [
-        {
-          "id": 54039,
-          "placeId": 10,
-          "auditorium": "AUD 3",
-          "time": "2026-12-17T19:00:00",
-          "date": "2026-12-17",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54039&placeId=10&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Adult",
-              "total": 8
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Senior",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 54041,
           "placeId": 10,
@@ -2640,7 +2570,7 @@
       ],
       "source": "wordpress+schedule",
       "imdbRating": 6.3,
-      "imdbVotes": 10701,
+      "imdbVotes": 10792,
       "poster": {
         "small": "posters/focker-in-law-sm.jpg",
         "large": "posters/focker-in-law.jpg"
