@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T00:12:19.300Z",
+  "generatedAt": "2026-12-19T05:37:00.628Z",
   "timeZone": "America/New_York",
   "cinema": {
     "name": "Star Theatre of St. Johnsbury",
@@ -31,76 +31,6 @@
         "Sat & Sun Early Matinees 12:00 1:15"
       ],
       "shows": [
-        {
-          "id": 53929,
-          "placeId": 9,
-          "auditorium": "AUD 2",
-          "time": "2026-12-18T19:15:00",
-          "date": "2026-12-18",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=53929&placeId=9&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Adult",
-              "total": 8
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Senior",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
-        {
-          "id": 53927,
-          "placeId": 8,
-          "auditorium": "AUD 1",
-          "time": "2026-12-18T21:00:00",
-          "date": "2026-12-18",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=53927&placeId=8&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Adult",
-              "total": 8
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Senior",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 53938,
           "placeId": 8,
@@ -1239,41 +1169,6 @@
       ],
       "shows": [
         {
-          "id": 53924,
-          "placeId": 11,
-          "auditorium": "AUD 4",
-          "time": "2026-12-18T21:15:00",
-          "date": "2026-12-18",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=53924&placeId=11&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Adult",
-              "total": 8
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Senior",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
-        {
           "id": 53940,
           "placeId": 11,
           "auditorium": "AUD 4",
@@ -1982,41 +1877,6 @@
         "Fri & Sat Late Show 9:15"
       ],
       "shows": [
-        {
-          "id": 54043,
-          "placeId": 10,
-          "auditorium": "AUD 3",
-          "time": "2026-12-18T21:15:00",
-          "date": "2026-12-18",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54043&placeId=10&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Adult",
-              "total": 8
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Senior",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 54045,
           "placeId": 10,
