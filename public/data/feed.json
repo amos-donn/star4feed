@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:28:25.573Z",
+  "generatedAt": "2026-12-20T22:43:13.909Z",
   "timeZone": "America/New_York",
   "cinema": {
     "name": "Star Theatre of St. Johnsbury",
@@ -31,68 +31,6 @@
         "Sat & Sun Early Matinees 12:00 1:15"
       ],
       "shows": [
-        {
-          "id": 53944,
-          "placeId": 8,
-          "auditorium": "AUD 1",
-          "time": "2026-12-20T15:00:00",
-          "date": "2026-12-20",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=53944&placeId=8&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
-        {
-          "id": 53947,
-          "placeId": 9,
-          "auditorium": "AUD 2",
-          "time": "2026-12-20T16:15:00",
-          "date": "2026-12-20",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=53947&placeId=9&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 53945,
           "placeId": 8,
@@ -878,37 +816,6 @@
       ],
       "shows": [
         {
-          "id": 53941,
-          "placeId": 11,
-          "auditorium": "AUD 4",
-          "time": "2026-12-20T15:15:00",
-          "date": "2026-12-20",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=53941&placeId=11&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
-        {
           "id": 53942,
           "placeId": 11,
           "auditorium": "AUD 4",
@@ -1423,37 +1330,6 @@
         "Fri & Sat Late Show 9:15"
       ],
       "shows": [
-        {
-          "id": 54049,
-          "placeId": 10,
-          "auditorium": "AUD 3",
-          "time": "2026-12-20T16:15:00",
-          "date": "2026-12-20",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54049&placeId=10&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 54055,
           "placeId": 10,
