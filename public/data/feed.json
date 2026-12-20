@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T08:36:55.873Z",
+  "generatedAt": "2026-12-20T15:05:09.851Z",
   "timeZone": "America/New_York",
   "cinema": {
     "name": "Star Theatre of St. Johnsbury",
@@ -9,7 +9,7 @@
     "ticketHome": "https://app.formovietickets.com/?chain=independent&rtn=18015"
   },
   "rangeText": "Thursday 12/17 thru Monday 12/21",
-  "imdbRatingsAsOf": "2026-12-19",
+  "imdbRatingsAsOf": "2026-12-20",
   "nowPlaying": [
     {
       "id": "avengers-doomsday",
@@ -913,7 +913,7 @@
       ],
       "source": "wordpress+schedule",
       "imdbRating": 6.9,
-      "imdbVotes": 93871,
+      "imdbVotes": 130450,
       "poster": {
         "small": "posters/avengers-doomsday-sm.jpg",
         "large": "posters/avengers-doomsday.jpg"
@@ -1492,7 +1492,7 @@
       ],
       "source": "wordpress+schedule",
       "imdbRating": 7.9,
-      "imdbVotes": 32226,
+      "imdbVotes": 46569,
       "poster": {
         "small": "posters/dune-part-three-sm.jpg",
         "large": "posters/dune-part-three.jpg"
@@ -1581,7 +1581,7 @@
       ],
       "source": "wordpress+schedule",
       "imdbRating": 6.4,
-      "imdbVotes": 5299,
+      "imdbVotes": 5399,
       "poster": {
         "small": "posters/violent-night-2-sm.jpg",
         "large": "posters/violent-night-2.jpg"
@@ -1708,7 +1708,7 @@
       ],
       "source": "wordpress+schedule",
       "imdbRating": 6.3,
-      "imdbVotes": 10990,
+      "imdbVotes": 11150,
       "poster": {
         "small": "posters/focker-in-law-sm.jpg",
         "large": "posters/focker-in-law.jpg"
