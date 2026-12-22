@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T18:40:23.884Z",
+  "generatedAt": "2026-12-22T01:12:32.356Z",
   "timeZone": "America/New_York",
   "cinema": {
     "name": "Star Theatre of St. Johnsbury",
@@ -31,138 +31,6 @@
         "Sat & Sun Early Matinees 12:00 1:15"
       ],
       "shows": [
-        {
-          "id": 53954,
-          "placeId": 8,
-          "auditorium": "AUD 1",
-          "time": "2026-12-21T15:00:00",
-          "date": "2026-12-21",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=53954&placeId=8&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
-        {
-          "id": 53956,
-          "placeId": 9,
-          "auditorium": "AUD 2",
-          "time": "2026-12-21T16:15:00",
-          "date": "2026-12-21",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=53956&placeId=9&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
-        {
-          "id": 53955,
-          "placeId": 8,
-          "auditorium": "AUD 1",
-          "time": "2026-12-21T18:00:00",
-          "date": "2026-12-21",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=53955&placeId=8&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Adult",
-              "total": 8
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Senior",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
-        {
-          "id": 53957,
-          "placeId": 9,
-          "auditorium": "AUD 2",
-          "time": "2026-12-21T19:15:00",
-          "date": "2026-12-21",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=53957&placeId=9&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Adult",
-              "total": 8
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Senior",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 54068,
           "placeId": 8,
@@ -1498,72 +1366,6 @@
       ],
       "shows": [
         {
-          "id": 53952,
-          "placeId": 11,
-          "auditorium": "AUD 4",
-          "time": "2026-12-21T15:15:00",
-          "date": "2026-12-21",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=53952&placeId=11&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
-        {
-          "id": 53953,
-          "placeId": 11,
-          "auditorium": "AUD 4",
-          "time": "2026-12-21T18:15:00",
-          "date": "2026-12-21",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=53953&placeId=11&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Adult",
-              "total": 8
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Senior",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
-        {
           "id": 54071,
           "placeId": 11,
           "auditorium": "AUD 4",
@@ -2728,40 +2530,8 @@
         "Daily 4:15",
         "Fri & Sat Late Show 9:15"
       ],
-      "shows": [
-        {
-          "id": 54055,
-          "placeId": 10,
-          "auditorium": "AUD 3",
-          "time": "2026-12-21T16:15:00",
-          "date": "2026-12-21",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54055&placeId=10&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        }
-      ],
-      "source": "wordpress+schedule",
+      "shows": [],
+      "source": "wordpress",
       "imdbRating": 6.4,
       "imdbVotes": 5528,
       "poster": {
@@ -2785,44 +2555,8 @@
         "Daily 7:00",
         "Sat & Sun Early Matinee 1:30"
       ],
-      "shows": [
-        {
-          "id": 54054,
-          "placeId": 10,
-          "auditorium": "AUD 3",
-          "time": "2026-12-21T19:00:00",
-          "date": "2026-12-21",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54054&placeId=10&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Adult",
-              "total": 8
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Senior",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        }
-      ],
-      "source": "wordpress+schedule",
+      "shows": [],
+      "source": "wordpress",
       "imdbRating": 6.3,
       "imdbVotes": 11328,
       "poster": {
