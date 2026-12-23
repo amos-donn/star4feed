@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:15:06.539Z",
+  "generatedAt": "2026-12-23T01:34:51.996Z",
   "timeZone": "America/New_York",
   "cinema": {
     "name": "Star Theatre of St. Johnsbury",
@@ -28,52 +28,6 @@
         "12:30 2:40 4:50 7:00 9:05"
       ],
       "shows": [
-        {
-          "id": 54075,
-          "placeId": 10,
-          "auditorium": "AUD 3",
-          "time": "2026-12-22T16:50:00",
-          "date": "2026-12-22",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54075&placeId=10&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
-        {
-          "id": 54076,
-          "placeId": 10,
-          "auditorium": "AUD 3",
-          "time": "2026-12-22T19:00:00",
-          "date": "2026-12-22",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54076&placeId=10&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 54077,
           "placeId": 10,
@@ -1412,52 +1366,6 @@
       ],
       "shows": [
         {
-          "id": 54066,
-          "placeId": 8,
-          "auditorium": "AUD 1",
-          "time": "2026-12-22T18:00:00",
-          "date": "2026-12-22",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54066&placeId=8&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
-        {
-          "id": 54062,
-          "placeId": 9,
-          "auditorium": "AUD 2",
-          "time": "2026-12-22T19:15:00",
-          "date": "2026-12-22",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54062&placeId=9&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
-        {
           "id": 54069,
           "placeId": 8,
           "auditorium": "AUD 1",
@@ -2651,29 +2559,6 @@
         "12:15 3:15 6:15 9:15"
       ],
       "shows": [
-        {
-          "id": 54064,
-          "placeId": 11,
-          "auditorium": "AUD 4",
-          "time": "2026-12-22T18:15:00",
-          "date": "2026-12-22",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54064&placeId=11&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 54072,
           "placeId": 11,
