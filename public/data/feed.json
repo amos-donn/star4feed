@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T08:24:52.160Z",
+  "generatedAt": "2026-12-23T15:56:20.965Z",
   "timeZone": "America/New_York",
   "cinema": {
     "name": "Star Theatre of St. Johnsbury",
@@ -9,7 +9,7 @@
     "ticketHome": "https://app.formovietickets.com/?chain=independent&rtn=18015"
   },
   "rangeText": null,
-  "imdbRatingsAsOf": "2026-12-22",
+  "imdbRatingsAsOf": "2026-12-23",
   "nowPlaying": [
     {
       "id": "the-angry-birds-movie-3",
@@ -1317,8 +1317,8 @@
         }
       ],
       "source": "wordpress+schedule",
-      "imdbRating": null,
-      "imdbVotes": null,
+      "imdbRating": 5.4,
+      "imdbVotes": 114,
       "poster": {
         "small": "posters/the-angry-birds-movie-3-sm.jpg",
         "large": "posters/the-angry-birds-movie-3.jpg"
@@ -2488,8 +2488,8 @@
         }
       ],
       "source": "wordpress+schedule",
-      "imdbRating": 6.8,
-      "imdbVotes": 184651,
+      "imdbRating": 6.7,
+      "imdbVotes": 201220,
       "poster": {
         "small": "posters/avengers-doomsday-sm.jpg",
         "large": "posters/avengers-doomsday.jpg"
@@ -3563,7 +3563,7 @@
       ],
       "source": "wordpress+schedule",
       "imdbRating": 7.8,
-      "imdbVotes": 73232,
+      "imdbVotes": 83008,
       "poster": {
         "small": "posters/dune-part-three-sm.jpg",
         "large": "posters/dune-part-three.jpg"
