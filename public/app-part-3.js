@@ -1,32 +1,47 @@
-    svg += '<text class="map-region" x="' + px(-72.46).toFixed(1) + '" y="' + py(44.58).toFixed(1) + '">VERMONT</text>';
-    svg += '<text class="map-region" x="' + px(-71.56).toFixed(1) + '" y="' + py(44.18).toFixed(1) + '">NEW HAMPSHIRE</text>';
-    var placed = [];
-    active.forEach(function (t, i) {
-      var covered = t.status === 'covered';
-      var cls = covered ? 'map-pin map-pin--covered' : 'map-pin map-pin--planned';
-      var ox = px(t.lon), oy = py(t.lat);
-      var x = ox, y = oy;
-      // Nudge pins apart when two theaters sit almost on the same spot.
-      for (var k = 0; k < 6; k++) {
-        var hit = placed.some(function (p) { return Math.hypot(p.x - x, p.y - y) < 14; });
-        if (!hit) break;
-        x += 11; y += (k % 2 ? 9 : -9);
-      }
-      placed.push({ x: x, y: y });
-      if (Math.abs(x - ox) > 1) {
-        svg += '<line class="map-axis" x1="' + ox.toFixed(1) + '" y1="' + oy.toFixed(1) + '" x2="' + x.toFixed(1) + '" y2="' + y.toFixed(1) + '"/>';
-      }
-      x = x.toFixed(1); y = y.toFixed(1);
-      svg += '<a class="' + cls + '" href="#theater-' + esc(t.id) + '" aria-label="' + esc(t.name + ', ' + distLabel(t) + (covered ? ', showtimes on star4FEED' : ', planned')) + '">' +
-        '<title>' + esc(t.name + ' · ' + distLabel(t)) + '</title>' +
-        '<circle cx="' + x + '" cy="' + y + '" r="' + (covered ? 7 : 6) + '"/>' +
-        '<text x="' + x + '" y="' + y + '">' + (i + 1) + '</text></a>';
+  function gmapUrl(t) {
+    return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(Number(t.lat).toFixed(6) + ',' + Number(t.lon).toFixed(6));
+  }
+
+  // Google Maps embed (no API key) centered on Star Theatre at a fixed zoom.
+  // The plain embed carries no custom markers, so the 10/25/50-mile rings are
+  // drawn on top at the exact pixel radius for that zoom, and a numbered pin
+  // list beside the map matches the list below. Each pin number links to that
+  // theater's place in Google Maps.
+  function theaterMapHtml() {
+    var doc = state.theaters;
+    if (!doc) return '';
+    var active = openTheaters();
+    var origin = doc.origin || { lat: 44.4177571, lon: -72.0164422 };
+    var vw = window.innerWidth || 1024;
+    var zoom = vw >= 760 ? 8 : 7;
+    var k = zoom === 8 ? 1 : 0.5;
+    var src = 'https://maps.google.com/maps?ll=' + Number(origin.lat).toFixed(6) + ',' + Number(origin.lon).toFixed(6) +
+      '&z=' + zoom + '&output=embed';
+    var rings = '';
+    [[10, 36.82], [25, 92.05], [50, 184.1]].forEach(function (ring) {
+      var r = ring[1] * k;
+      rings += '<circle r="' + r.toFixed(1) + '"/>' +
+        '<text x="0" y="' + ((zoom === 8 ? 11 : 9) - r).toFixed(1) + '">' + ring[0] + ' mi</text>';
     });
-    svg += '</svg>';
-    return '<div class="map-wrap"><div class="map-scroll">' + svg + '</div></div>' +
+    var pins = active.map(function (t, i) {
+      var covered = t.status === 'covered';
+      var n = i + 1;
+      return '<li class="map-pin-item' + (covered ? ' map-pin-item--covered' : '') + '">' +
+        '<a class="map-pin-num" href="' + esc(gmapUrl(t)) + '" target="_blank" rel="noopener" aria-label="' +
+          esc('Open ' + t.name + ' in Google Maps, pin ' + n + ' (opens in a new tab)') + '">' + n + '</a>' +
+        '<a class="map-pin-name" href="#theater-' + esc(t.id) + '">' + esc(t.name) + '</a>' +
+        '<span class="map-pin-dist">' + esc(distLabel(t)) + '</span></li>';
+    }).join('');
+    return '<div class="gmap-layout">' +
+      '<div class="gmap-wrap">' +
+        '<iframe class="gmap-frame" title="Google Map of movie theaters within 50 miles of Star Theatre, St. Johnsbury, Vermont" src="' + esc(src) + '" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>' +
+        '<svg class="gmap-rings" width="400" height="400" viewBox="-200 -200 400 400" aria-hidden="true" focusable="false">' + rings + '</svg>' +
+      '</div>' +
+      '<div class="gmap-pins"><ol class="map-pin-list">' + pins + '</ol></div>' +
+      '</div>' +
       '<p class="map-legend"><span><span class="legend-dot legend-dot--covered"></span>Showtimes on star4FEED</span>' +
       '<span><span class="legend-dot legend-dot--planned"></span>Planned</span>' +
-      '<span>Dashed rings: 10, 25 and 50 miles. Pin numbers match the list.</span></p>';
+      '<span>Dashed rings: 10, 25 and 50 miles from Star Theatre. Pin numbers match the list; select a number to open that theater in Google Maps.</span></p>';
   }
 
   function showHour(show) {
@@ -130,12 +145,18 @@
 
   function filterCountHtml() {
     var f = readFilters();
-    var n = filterResults().length;
+    var items = filterResults();
+    var n = items.length;
     var covered = coveredTheaters();
-    var from = covered.length + (covered.length === 1 ? ' theater' : ' theaters');
+    var from;
     if (f.theater !== 'all') {
       var pick = covered.filter(function (t) { return t.id === f.theater; })[0];
-      if (pick) from = pick.name;
+      from = pick ? pick.name : String(n) + ' theaters';
+    } else {
+      var seen = {};
+      items.forEach(function (it) { seen[it.theater.id] = true; });
+      var count = Object.keys(seen).length;
+      from = count + (count === 1 ? ' theater' : ' theaters');
     }
     return 'Showing ' + n + (n === 1 ? ' film' : ' films') + ' from ' + from + '.';
   }
@@ -223,7 +244,7 @@
     var nameHtml = esc(t.name);
     if (t.website) {
       nameHtml = '<a href="' + esc(t.website) + '" target="_blank" rel="noopener">' + esc(t.name) + icon('arrow-up-right', 14) +
-        '<span class="sr-only"> (opens the theater\'s website in a new tab)</span>' + '</a>';
+        '<span class="sr-only"> (opens the theater\'s website in a new tab)</span></a>';
     }
     return '<li class="theater-item theater-item--closed" id="theater-' + esc(t.id) + '">' +
       '<div class="theater-main"><h3 class="theater-name">' + nameHtml + '</h3>' +
@@ -248,12 +269,15 @@
     var doc = state.theaters;
     var active = openTheaters();
     var closed = closedTheaters();
-    var coveredCount = coveredTheaters().length;
+    var withFilms = coveredTheaters().filter(function (t) {
+      var f = feedFor(t.id);
+      return f && (f.nowPlaying || []).length;
+    }).length;
     var radius = doc.radiusMiles || 50;
     var lede = active.length + ' open movie theaters within ' + radius + ' miles of Star Theatre. Distances are straight-line miles.' +
-      (coveredCount > 1 ? ' ' + coveredCount + ' have showtimes here.' : '');
+      (withFilms > 1 ? ' ' + withFilms + ' have showtimes here.' : '');
     var html = '<div class="page-header"><h1>Theaters</h1><p class="lede">' + esc(lede) + '</p></div>' +
-      '<section class="map-section" aria-labelledby="map-label"><h2 class="section-label" id="map-label">Map of covered theaters</h2>' + theaterMapHtml() + '</section>';
+      '<section class="map-section" aria-labelledby="map-label"><h2 class="section-label" id="map-label">Map of theaters within 50 miles</h2>' + theaterMapHtml() + '</section>';
     var finder = finderHtml();
     if (finder) {
       html += '<section class="section" aria-labelledby="finder-label"><h2 class="section-label" id="finder-label">Find a film</h2>' + finder + '</section>';
