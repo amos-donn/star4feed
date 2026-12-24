@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:50:51.919Z",
+  "generatedAt": "2026-12-24T21:04:43.306Z",
   "timeZone": "America/New_York",
   "cinema": {
     "name": "Star Theatre of St. Johnsbury",
@@ -29,68 +29,6 @@
         "1:15 4:00"
       ],
       "shows": [
-        {
-          "id": 54121,
-          "placeId": 9,
-          "auditorium": "AUD 2",
-          "time": "2026-12-24T13:15:00",
-          "date": "2026-12-24",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54121&placeId=9&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
-        {
-          "id": 54122,
-          "placeId": 9,
-          "auditorium": "AUD 2",
-          "time": "2026-12-24T16:00:00",
-          "date": "2026-12-24",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54122&placeId=9&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 54124,
           "placeId": 9,
@@ -970,68 +908,6 @@
         "12:30 2:40 4:50"
       ],
       "shows": [
-        {
-          "id": 54105,
-          "placeId": 10,
-          "auditorium": "AUD 3",
-          "time": "2026-12-24T12:30:00",
-          "date": "2026-12-24",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54105&placeId=10&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
-        {
-          "id": 54106,
-          "placeId": 10,
-          "auditorium": "AUD 3",
-          "time": "2026-12-24T14:40:00",
-          "date": "2026-12-24",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54106&placeId=10&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 54107,
           "placeId": 10,
@@ -2122,68 +1998,6 @@
       ],
       "shows": [
         {
-          "id": 54100,
-          "placeId": 8,
-          "auditorium": "AUD 1",
-          "time": "2026-12-24T12:00:00",
-          "date": "2026-12-24",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54100&placeId=8&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
-        {
-          "id": 54097,
-          "placeId": 8,
-          "auditorium": "AUD 1",
-          "time": "2026-12-24T15:00:00",
-          "date": "2026-12-24",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54097&placeId=8&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
-        {
           "id": 54126,
           "placeId": 8,
           "auditorium": "AUD 1",
@@ -3063,68 +2877,6 @@
         "12:15 3:15"
       ],
       "shows": [
-        {
-          "id": 54103,
-          "placeId": 11,
-          "auditorium": "AUD 4",
-          "time": "2026-12-24T12:15:00",
-          "date": "2026-12-24",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54103&placeId=11&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
-        {
-          "id": 54095,
-          "placeId": 11,
-          "auditorium": "AUD 4",
-          "time": "2026-12-24T15:15:00",
-          "date": "2026-12-24",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54095&placeId=11&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 54125,
           "placeId": 11,
