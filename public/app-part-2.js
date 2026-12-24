@@ -235,6 +235,8 @@
           byDate[x.t.date].push(x);
         });
         groups.forEach(function (date) { body += dayGroupHtml(date, byDate[date], today); });
+        var feedNote = found.feed && found.feed.cinema && found.feed.cinema.showtimeNote;
+        if (feedNote) body += '<p class="quiet showtimes-note">' + esc(feedNote) + '</p>';
         body += '<p class="quiet showtimes-note">Times are set by the cinema and can change.</p>';
       }
       showtimes = '<section class="section" aria-labelledby="showtimes-label"><h2 class="section-label" id="showtimes-label">Showtimes</h2>' + body + '</section>';
