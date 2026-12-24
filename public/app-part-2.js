@@ -307,22 +307,3 @@
     return (t.approximate ? '≈' : '') + Number(t.distanceMiles).toFixed(1) + ' mi';
   }
 
-  function theaterMapHtml() {
-    var doc = state.theaters;
-    if (!doc) return '';
-    var active = openTheaters();
-    var origin = doc.origin || { lat: 44.4177571, lon: -72.0164422 };
-    var W = 720, H = 440, cx = 360, cy = 220, K = 3.3;
-    var cosLat = Math.cos(origin.lat * Math.PI / 180);
-    function px(lon) { return cx + (lon - origin.lon) * cosLat * 69.172 * K; }
-    function py(lat) { return cy - (lat - origin.lat) * 69.172 * K; }
-    var svg = '<svg class="theater-map" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Map of movie theaters within 50 miles of Star Theatre in St. Johnsbury">';
-    [10, 25, 50].forEach(function (mi) {
-      var r = mi * K;
-      svg += '<circle class="map-ring" cx="' + cx + '" cy="' + cy + '" r="' + r.toFixed(1) + '"/>';
-      if (mi !== 10) {
-        svg += '<text class="map-ring-label" x="' + cx + '" y="' + (cy - r + 13).toFixed(1) + '">' + mi + ' mi</text>';
-      }
-    });
-    svg += '<line class="map-axis" x1="' + cx + '" y1="10" x2="' + cx + '" y2="' + (H - 10) + '"/>';
-    svg += '<line class="map-axis" x1="10" y1="' + cy + '" x2="' + (W - 10) + '" y2="' + cy + '"/>';
