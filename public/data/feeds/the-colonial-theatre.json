@@ -1,0 +1,16 @@
+{
+  "generatedAt": "2026-12-24T22:20:33.594Z",
+  "timeZone": "America/New_York",
+  "cinema": {
+    "name": "The Colonial Theatre",
+    "site": "https://bethlehemcolonial.org/",
+    "phone": "(603) 869-3422",
+    "address": "2050 Main St, Bethlehem, NH 03574",
+    "ticketHome": "https://bethlehemcolonial.org/series/movies/",
+    "showtimeNote": "The Colonial Theatre is closed for the season. Film showtimes return in May 2027. Call (603) 869-3422 for the event line."
+  },
+  "rangeText": null,
+  "imdbRatingsAsOf": null,
+  "nowPlaying": [],
+  "comingSoon": []
+}
