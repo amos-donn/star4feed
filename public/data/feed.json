@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T21:47:52.199Z",
+  "generatedAt": "2026-12-24T21:49:13.188Z",
   "timeZone": "America/New_York",
   "cinema": {
     "name": "Star Theatre of St. Johnsbury",
@@ -15,12 +15,8 @@
       "id": "jumanji-open-world",
       "title": "Jumanji: Open World",
       "rating": "PG-13",
-      "runtimeMinutes": 126,
-      "genres": [
-        "Comedy",
-        "Fantasy",
-        "Jungle Adventure"
-      ],
+      "runtimeMinutes": 131,
+      "genres": [],
       "synopsis": "The players have escaped the ever-changing jungles of Jumanji, but this time the game breaks free of its console, unleashing chaos into our world.",
       "imdb": "https://www.imdb.com/title/tt26735127/",
       "imdbId": "tt26735127",
@@ -895,11 +891,8 @@
       "id": "the-angry-birds-movie-3",
       "title": "The Angry Birds Movie 3",
       "rating": "PG",
-      "runtimeMinutes": 98,
-      "genres": [
-        "Animation",
-        "Family"
-      ],
+      "runtimeMinutes": 108,
+      "genres": [],
       "synopsis": "Red faces his greatest challenge yet, which is being a dad - and also saving the world.",
       "imdb": "https://www.imdb.com/title/tt32557122/",
       "imdbId": "tt32557122",
@@ -1983,12 +1976,8 @@
       "id": "avengers-doomsday",
       "title": "Avengers: Doomsday",
       "rating": "PG-13",
-      "runtimeMinutes": 150,
-      "genres": [
-        "Marvel",
-        "Superhero",
-        "Action/Adventure"
-      ],
+      "runtimeMinutes": 161,
+      "genres": [],
       "synopsis": "Heroes from three different worlds must unite when they're thrust together to confront a catastrophic danger that could destroy everything they know.",
       "imdb": "https://www.imdb.com/title/tt21357150/",
       "imdbId": "tt21357150",
@@ -2863,12 +2852,8 @@
       "id": "dune-part-three",
       "title": "Dune: Part Three",
       "rating": "PG-13",
-      "runtimeMinutes": 150,
-      "genres": [
-        "Action",
-        "Sci Fi",
-        "Epic"
-      ],
+      "runtimeMinutes": 160,
+      "genres": [],
       "synopsis": "Emperor Paul Atreides faces the fallout from his ascent to power as political plots and a galaxy-wide holy war endanger the future only he can see.",
       "imdb": "https://www.imdb.com/title/tt31378509/",
       "imdbId": "tt31378509",
@@ -3744,12 +3729,9 @@
     {
       "id": "children-of-blood-and-bone",
       "title": "Children of Blood and Bone",
-      "rating": "PG-13",
-      "runtimeMinutes": 146,
-      "genres": [
-        "Adventure",
-        "Fantasy"
-      ],
+      "rating": "",
+      "runtimeMinutes": null,
+      "genres": [],
       "synopsis": "A young woman and her brother go on a quest to reclaim the magic that was violently stolen from their people, allying with the daughter and son of a king to fight back against his brutal rule.",
       "imdb": "https://www.imdb.com/title/tt6779038/",
       "imdbId": "tt6779038",
@@ -3764,13 +3746,9 @@
     {
       "id": "animal-friends",
       "title": "Animal Friends",
-      "rating": "R",
+      "rating": "",
       "runtimeMinutes": null,
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Crime"
-      ],
+      "genres": [],
       "synopsis": "Two fugitive animals embark on an adventure across America to find the ranch that was once their home, healing their friendship while pursued by an equally \"odd-couple\" DEA agent and Fish and Wildlife ranger with something to prove.",
       "imdb": "https://www.imdb.com/title/tt16911616/",
       "imdbId": "tt16911616",
