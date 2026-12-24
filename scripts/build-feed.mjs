@@ -6,7 +6,7 @@
 
 import { mkdir, writeFile, readFile, readdir, unlink, rename } from 'node:fs/promises';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { gunzipSync } from 'node:zlib';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -177,7 +177,7 @@ function extractHeadingModules(html) {
 }
 
 function fieldFromSubheading(block, label) {
-  const re = new RegExp(`<strong>\\s*${label}\\s*:?\\s*<\\/strong>([\\s\\S]*?)(?=<br\\s*\\/?>|<\\/p>|<strong>|$)`, 'i');
+  const re = new RegExp(`<strong>\\s*${label}\\s*:?\\s*<\\/strong>([\\s\S]*?)(?=<br\\s*\\/?>|<\\/p>|<strong>|$)`, 'i');
   const m = re.exec(block);
   return m ? oneLine(cleanText(m[1])) : '';
 }
@@ -495,7 +495,8 @@ async function resolvePosters(films) {
   try {
     const existing = await readdir(POSTER_DIR);
     for (const f of existing) {
-      if (!keep.has(f)) await unlink(path.join(POSTER_DIR, f)).catch(() => {});
+      // Other theaters keep their own prefixed poster files ("<theater-id>--...").
+      if (!keep.has(f) && !f.includes('--')) await unlink(path.join(POSTER_DIR, f)).catch(() => {});
     }
   } catch {
     /* poster dir may not exist yet */
@@ -806,6 +807,26 @@ async function main() {
   console.log(
     `[snapshot] wrote public/data/feed.json: nowPlaying=${feed.nowPlaying.length}, comingSoon=${feed.comingSoon.length}, shows=${allShows.length}, bytes=${json.length}`
   );
+
+  // Build every additional covered theater with its own adapter. A failure in
+  // one adapter keeps its previous feed and does not block the others.
+  const adapterDir = path.join(ROOT, 'scripts', 'adapters');
+  let adapterFiles = [];
+  try {
+    adapterFiles = (await readdir(adapterDir)).filter((f) => f.endsWith('.mjs') && !f.startsWith('_')).sort();
+  } catch {
+    adapterFiles = [];
+  }
+  for (const file of adapterFiles) {
+    try {
+      const mod = await import(pathToFileURL(path.join(adapterDir, file)).href);
+      if (typeof mod.build !== 'function') continue;
+      const res = await mod.build();
+      console.log(`[snapshot] ${file}: ${typeof res === 'string' ? res : 'ok'}`);
+    } catch (err) {
+      console.error(`[snapshot] ${file} FAILED: ${err && err.message ? err.message : err}`);
+    }
+  }
 }
 
 main().catch((err) => {
