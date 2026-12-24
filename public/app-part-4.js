@@ -1,3 +1,6 @@
+    }
+    return '<div class="skeleton" aria-hidden="true"><div class="page-header"><div class="sk sk-title"></div><div class="sk sk-lede"></div></div>' + rows + '</div>' +
+      '<p class="sr-only" role="status">Loading showtimes</p>';
   }
 
   function skeletonDetailHtml() {
