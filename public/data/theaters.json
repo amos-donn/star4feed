@@ -1,0 +1,230 @@
+{
+  "updated": "2026-12-24",
+  "origin": {
+    "name": "Star Theatre of St. Johnsbury",
+    "address": "17 Eastern Ave, St. Johnsbury, VT 05819",
+    "lat": 44.4177571,
+    "lon": -72.0164422
+  },
+  "radiusMiles": 50,
+  "distanceNote": "Straight-line miles from Star Theatre.",
+  "theaters": [
+    {
+      "id": "star-theatre",
+      "name": "Star Theatre of St. Johnsbury",
+      "address": "17 Eastern Ave, St. Johnsbury, VT 05819",
+      "lat": 44.4177571,
+      "lon": -72.0164422,
+      "distanceMiles": 0,
+      "website": "https://star4cinemas.com/",
+      "status": "covered",
+      "feed": "data/feed.json"
+    },
+    {
+      "id": "catamount-arts",
+      "name": "Catamount Arts",
+      "address": "115 Eastern Ave, St. Johnsbury, VT 05819",
+      "lat": 44.4181809,
+      "lon": -72.0183566,
+      "distanceMiles": 0.1,
+      "website": "https://www.catamountarts.org/",
+      "status": "planned"
+    },
+    {
+      "id": "jax-jr-cinemas",
+      "name": "Jax Jr. Cinemas",
+      "address": "32 Main St, Littleton, NH 03561",
+      "lat": 44.3065888,
+      "lon": -71.7719847,
+      "distanceMiles": 14.3,
+      "website": "https://jaxjr.com/",
+      "status": "planned"
+    },
+    {
+      "id": "the-colonial-theatre",
+      "name": "The Colonial Theatre",
+      "address": "2050 Main St, Bethlehem, NH 03574",
+      "lat": 44.2799849,
+      "lon": -71.6901771,
+      "distanceMiles": 18.7,
+      "website": "https://bethlehemcolonial.org/",
+      "status": "planned"
+    },
+    {
+      "id": "rialto-theatre",
+      "name": "Rialto Theatre",
+      "address": "80 Main St, Lancaster, NH 03584",
+      "lat": 44.489077,
+      "lon": -71.5700433,
+      "distanceMiles": 22.6,
+      "website": "https://www.lancasterrialto.com/",
+      "status": "planned"
+    },
+    {
+      "id": "paramount-twin-cinema",
+      "name": "Paramount Twin Cinema",
+      "address": "241 N Main St, Barre, VT 05641",
+      "lat": 44.1995453,
+      "lon": -72.5036701,
+      "distanceMiles": 28.4,
+      "website": "https://fgbtheaters.com/",
+      "status": "planned"
+    },
+    {
+      "id": "savoy-theater",
+      "name": "Savoy Theater",
+      "address": "26 Main St, Montpelier, VT 05602",
+      "lat": 44.2590329,
+      "lon": -72.576574,
+      "distanceMiles": 29.8,
+      "website": "https://savoytheater.com/",
+      "status": "planned"
+    },
+    {
+      "id": "capitol-showplace",
+      "name": "Capitol Showplace",
+      "address": "93 State St, Montpelier, VT 05602",
+      "lat": 44.2609296,
+      "lon": -72.5783577,
+      "distanceMiles": 29.8,
+      "website": "https://fgbtheaters.com/",
+      "status": "planned"
+    },
+    {
+      "id": "bijou-cineplex-4",
+      "name": "Bijou Cineplex 4",
+      "address": "107 Portland St, Morrisville, VT 05661",
+      "lat": 44.56335,
+      "lon": -72.5987,
+      "distanceMiles": 30.4,
+      "website": "https://bijou4.com/",
+      "status": "planned"
+    },
+    {
+      "id": "barnzs-lincoln-cinema",
+      "name": "BarnZ's Lincoln Cinema",
+      "address": "10 Paper Mill Dr, Lincoln, NH 03251",
+      "lat": 44.0413485,
+      "lon": -71.6709281,
+      "distanceMiles": 31.1,
+      "website": "https://barnzs.com/our-locations/x07i0-barnzs-lincoln-cinema/",
+      "status": "planned"
+    },
+    {
+      "id": "stowe-cinema-3plex",
+      "name": "Stowe Cinema 3Plex",
+      "address": "454 Mountain Rd, Stowe, VT 05672",
+      "lat": 44.4716579,
+      "lon": -72.6868027,
+      "distanceMiles": 33.3,
+      "website": "https://stowecinema.com/",
+      "status": "planned"
+    },
+    {
+      "id": "city-cinema",
+      "name": "City Cinema",
+      "address": "137 Waterfront Plaza, Newport, VT 05855",
+      "lat": 44.9410565,
+      "lon": -72.2054184,
+      "distanceMiles": 37.3,
+      "website": "https://citycinemanewport.com/",
+      "status": "planned"
+    },
+    {
+      "id": "haskell-opera-house",
+      "name": "Haskell Opera House",
+      "address": "1 Church St, Stanstead, QC J0B 3E2 (US entrance: 93 Caswell Ave, Derby Line, VT)",
+      "lat": 45.0058467,
+      "lon": -72.097826,
+      "distanceMiles": 40.8,
+      "website": "https://www.haskelloperahouse.org/",
+      "status": "planned"
+    },
+    {
+      "id": "big-picture-theater",
+      "name": "Big Picture Theater",
+      "address": "48 Carroll Rd, Waitsfield, VT 05673",
+      "lat": 44.1884118,
+      "lon": -72.8328792,
+      "distanceMiles": 43.4,
+      "website": "https://bigpicturetheater.info/",
+      "status": "planned"
+    },
+    {
+      "id": "playhouse-movie-theatre",
+      "name": "Playhouse Movie Theatre",
+      "address": "11 S Main St, Randolph, VT 05060",
+      "lat": 43.9218179,
+      "lon": -72.6653392,
+      "distanceMiles": 47,
+      "website": "https://playhouseflicks.com/",
+      "status": "planned"
+    },
+    {
+      "id": "flying-monkey",
+      "name": "The Flying Monkey Movie House",
+      "address": "39 Main St, Plymouth, NH 03264",
+      "lat": 43.7554688,
+      "lon": -71.6873914,
+      "distanceMiles": 48.6,
+      "website": "https://flyingmonkeynh.com/",
+      "status": "planned"
+    },
+    {
+      "id": "meadows-twin-drive-in",
+      "name": "Meadows Twin Drive-In",
+      "address": "Route 135, Woodsville, NH 03785",
+      "lat": 44.1538,
+      "lon": -72.0362,
+      "distanceMiles": 18.4,
+      "approximate": true,
+      "website": null,
+      "status": "closed",
+      "closedNote": "Permanently closed."
+    },
+    {
+      "id": "northern-nights-drive-in",
+      "name": "Northern Nights Drive-In",
+      "address": "51 Causeway St, Lancaster, NH 03584",
+      "lat": 44.49956,
+      "lon": -71.56562,
+      "distanceMiles": 22.9,
+      "website": null,
+      "status": "closed",
+      "closedNote": "Permanently closed."
+    },
+    {
+      "id": "fairlee-drive-in",
+      "name": "Fairlee Motel & Drive-In Theater",
+      "address": "1809 US Route 5 N, Fairlee, VT 05045",
+      "lat": 43.9224088,
+      "lon": -72.125849,
+      "distanceMiles": 35.3,
+      "website": "https://fairleedrivein.com/",
+      "status": "closed",
+      "closedNote": "Closed for the season. Reopens in summer."
+    },
+    {
+      "id": "princess-theatre",
+      "name": "Princess Theatre",
+      "address": "25 Green Sq, Berlin, NH 03570",
+      "lat": 44.46785,
+      "lon": -71.18349,
+      "distanceMiles": 41.2,
+      "website": null,
+      "status": "closed",
+      "closedNote": "Closed since 2011 and later demolished."
+    },
+    {
+      "id": "bethel-drive-in",
+      "name": "Bethel Drive-In",
+      "address": "36 Bethel Dr, Bethel, VT 05032",
+      "lat": 43.8689641,
+      "lon": -72.6425471,
+      "distanceMiles": 49,
+      "website": "https://betheldrivein.com/",
+      "status": "closed",
+      "closedNote": "Closed for the season. Movies return in 2027."
+    }
+  ]
+}
