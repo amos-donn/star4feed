@@ -28,7 +28,8 @@
       "lon": -72.0183566,
       "distanceMiles": 0.1,
       "website": "https://www.catamountarts.org/",
-      "status": "planned"
+      "status": "covered",
+      "feed": "data/feeds/catamount-arts.json"
     },
     {
       "id": "jax-jr-cinemas",
