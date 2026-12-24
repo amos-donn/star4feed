@@ -39,7 +39,9 @@
       "lon": -71.7719847,
       "distanceMiles": 14.3,
       "website": "https://jaxjr.com/",
-      "status": "planned"
+      "status": "covered",
+      "feed": "data/feeds/jax-jr-cinemas.json",
+      "note": "Showtimes use the cinema's posted weekly hours; it sells no tickets online. Call (603) 575-5314 to confirm."
     },
     {
       "id": "the-colonial-theatre",
