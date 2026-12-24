@@ -51,7 +51,9 @@
       "lon": -71.6901771,
       "distanceMiles": 18.7,
       "website": "https://bethlehemcolonial.org/",
-      "status": "planned"
+      "status": "covered",
+      "feed": "data/feeds/the-colonial-theatre.json",
+      "note": "Closed for the season. Films return in May 2027; the feed lists films again when showtimes are posted."
     },
     {
       "id": "rialto-theatre",

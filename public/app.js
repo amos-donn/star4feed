@@ -3,7 +3,7 @@
    runs the result as one script, so the app keeps one shared scope. */
 (function () {
   'use strict';
-  var PARTS = ['app-part-1.js?v=1', 'app-part-2.js?v=1', 'app-part-3.js?v=1', 'app-part-4.js?v=1'];
+  var PARTS = ['app-part-1.js?v=2', 'app-part-2.js?v=2', 'app-part-3.js?v=2', 'app-part-4.js?v=2'];
   Promise.all(PARTS.map(function (p) {
     return fetch(p, { cache: 'no-store' }).then(function (r) {
       if (!r.ok) throw new Error('HTTP ' + r.status);
