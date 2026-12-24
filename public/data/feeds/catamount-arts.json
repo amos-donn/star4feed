@@ -1,0 +1,483 @@
+{
+  "generatedAt": "2026-12-24T21:50:19.544Z",
+  "timeZone": "America/New_York",
+  "cinema": {
+    "name": "Catamount Arts",
+    "site": "https://www.catamountarts.org/",
+    "phone": "(802) 748-2600",
+    "address": "115 Eastern Ave., St. Johnsbury, VT 05819",
+    "ticketHome": "https://www.catamountarts.org/find-tickets"
+  },
+  "rangeText": null,
+  "imdbRatingsAsOf": null,
+  "nowPlaying": [
+    {
+      "id": "la-bola-negra",
+      "title": "La Bola Negra",
+      "rating": "R",
+      "runtimeMinutes": 157,
+      "genres": [],
+      "synopsis": "In 1932, a young man seeks admission to a private club. Five years later, during the Spanish Civil War, a musician falls for the prisoner he is assigned to guard. In 2017, an unexpected inheritance sends a historian back to Spain, where he begins to uncover his family’s buried past. Directors Javier Calvo and Javier Ambrossi weave the three stories together in a drama about queer lives and the secrets that pass between generations, inspired in part by an unfinished play by Federico García Lorca.",
+      "imdb": null,
+      "imdbId": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=lBVxKt0gKDY",
+      "showtimeLines": [],
+      "poster": {
+        "small": "posters/catamount-arts--la-bola-negra-sm.jpg",
+        "large": "posters/catamount-arts--la-bola-negra.jpg"
+      },
+      "shows": [
+        {
+          "id": 321201,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2026-12-26T16:00:00",
+          "date": "2026-12-26",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=321201",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": 321401,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2026-12-26T19:00:00",
+          "date": "2026-12-26",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=321401",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": 320401,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2026-12-27T13:30:00",
+          "date": "2026-12-27",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=320401",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": 319602,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2026-12-30T13:30:00",
+          "date": "2026-12-30",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=319602",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": 320601,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2026-12-30T19:00:00",
+          "date": "2026-12-30",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=320601",
+          "ticketTypes": [],
+          "fees": []
+        }
+      ],
+      "source": "catamountarts.org film page"
+    },
+    {
+      "id": "the-only-living-pickpocket-in-new-york",
+      "title": "The Only Living Pickpocket in New York",
+      "rating": "R",
+      "runtimeMinutes": 88,
+      "genres": [],
+      "synopsis": "Harry Lehman (John Turturro) can still slip a wallet out of a stranger’s pocket on a crowded New York subway. The trouble is, hardly anyone carries cash anymore. When Harry sells a stolen USB drive, he learns too late what it’s worth to a powerful crime family. Now he has to track it down. In this 2026 crime drama, writer and director Noah Segan follows Harry across a city he knows by heart and barely recognizes.",
+      "imdb": null,
+      "imdbId": null,
+      "trailerUrl": "https://youtu.be/iXA7BmrBBxs?si=Hf-N34p8H99RbIqa",
+      "showtimeLines": [],
+      "poster": {
+        "small": "posters/catamount-arts--the-only-living-pickpocket-in-new-york-sm.jpg",
+        "large": "posters/catamount-arts--the-only-living-pickpocket-in-new-york.jpg"
+      },
+      "shows": [
+        {
+          "id": 324801,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2027-01-10T13:30:00",
+          "date": "2027-01-10",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=324801",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": 325001,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2027-01-13T13:30:00",
+          "date": "2027-01-13",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=325001",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": 324402,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2027-01-13T19:00:00",
+          "date": "2027-01-13",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=324402",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": 325002,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2027-01-14T19:00:00",
+          "date": "2027-01-14",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=325002",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": 325201,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2027-01-15T19:00:00",
+          "date": "2027-01-15",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=325201",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": 325401,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2027-01-16T17:00:00",
+          "date": "2027-01-16",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=325401",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": 325402,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2027-01-16T19:00:00",
+          "date": "2027-01-16",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=325402",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": 325601,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2027-01-17T13:30:00",
+          "date": "2027-01-17",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=325601",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": 324602,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2027-01-20T13:30:00",
+          "date": "2027-01-20",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=324602",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": 325801,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2027-01-20T19:00:00",
+          "date": "2027-01-20",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=325801",
+          "ticketTypes": [],
+          "fees": []
+        }
+      ],
+      "source": "catamountarts.org film page"
+    },
+    {
+      "id": "the-airwaves-belonged-to-the-people-wbcn-and-the-american-revolution",
+      "title": "The Airwaves Belonged to the People: WBCN and The American Revolution",
+      "rating": "Not Rated",
+      "runtimeMinutes": 119,
+      "genres": [],
+      "synopsis": "Before social media and the internet, WBCN-FM gave Boston’s counterculture a place to gather, speak out, and be heard. Bill Lichtenstein’s documentary traces how the station fused free-form rock radio with reporting on the Vietnam War, civil rights, women’s rights, and LGBTQ rights, becoming both a platform for change and a participant in it. Rare archival recordings, unseen footage, and firsthand accounts bring this influential chapter in American music, media, and political history vividly to life.",
+      "imdb": null,
+      "imdbId": null,
+      "trailerUrl": "https://youtu.be/ljlNTH9UIzU?si=mo9wozTakyxiojuC",
+      "showtimeLines": [],
+      "poster": {
+        "small": "posters/catamount-arts--the-airwaves-belonged-to-the-people-wbcn-and-the-american-revolution-sm.jpg",
+        "large": "posters/catamount-arts--the-airwaves-belonged-to-the-people-wbcn-and-the-american-revolution.jpg"
+      },
+      "shows": [
+        {
+          "id": 301202,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2027-01-15T13:30:00",
+          "date": "2027-01-15",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=301202",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": 299004,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2027-01-15T16:00:00",
+          "date": "2027-01-15",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=299004",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": 302401,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2027-01-16T13:30:00",
+          "date": "2027-01-16",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=302401",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": 300004,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2027-01-16T16:00:00",
+          "date": "2027-01-16",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=300004",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": 299602,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2027-01-17T15:30:00",
+          "date": "2027-01-17",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=299602",
+          "ticketTypes": [],
+          "fees": []
+        }
+      ],
+      "source": "catamountarts.org film page"
+    },
+    {
+      "id": "club-kid",
+      "title": "Club Kid",
+      "rating": "R",
+      "runtimeMinutes": 126,
+      "genres": [],
+      "synopsis": "Peter knows how to throw a party. What he doesn’t know is that he has a son. When ten-year-old Arlo arrives in New York, the club promoter suddenly has to make room for a grieving boy in a life built around late nights on the dance floor. Writer and director Jordan Firstman stars opposite Reggie Absolom in this irreverent, tender comedy about the unlikely pair finding their way toward each other.",
+      "imdb": null,
+      "imdbId": null,
+      "trailerUrl": "https://youtu.be/guKEdb_iRXw",
+      "showtimeLines": [],
+      "poster": {
+        "small": "posters/catamount-arts--club-kid-sm.jpg",
+        "large": "posters/catamount-arts--club-kid.jpg"
+      },
+      "shows": [
+        {
+          "id": 324403,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2027-01-24T13:30:00",
+          "date": "2027-01-24",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=324403",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": 325203,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2027-01-27T13:30:00",
+          "date": "2027-01-27",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=325203",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": 325802,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2027-01-27T19:00:00",
+          "date": "2027-01-27",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=325802",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": 324203,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2027-01-28T19:00:00",
+          "date": "2027-01-28",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=324203",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": 326401,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2027-01-29T19:00:00",
+          "date": "2027-01-29",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=326401",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": 324404,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2027-01-30T17:00:00",
+          "date": "2027-01-30",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=324404",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": 326402,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2027-01-30T19:00:00",
+          "date": "2027-01-30",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=326402",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": 326002,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2027-02-03T13:30:00",
+          "date": "2027-02-03",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=326002",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": 326601,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2027-02-03T19:00:00",
+          "date": "2027-02-03",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=326601",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": 326801,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2027-02-04T19:00:00",
+          "date": "2027-02-04",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=326801",
+          "ticketTypes": [],
+          "fees": []
+        }
+      ],
+      "source": "catamountarts.org film page"
+    },
+    {
+      "id": "free-leonard-peltier",
+      "title": "Free Leonard Peltier",
+      "rating": "Not Rated",
+      "runtimeMinutes": 110,
+      "genres": [],
+      "synopsis": "In 1975, a shootout on the Pine Ridge Indian Reservation in South Dakota left two FBI agents and a Native American man dead. Leonard Peltier, a member of the American Indian Movement, was convicted of killing the agents and sentenced to two life terms. Through archival footage and Peltier’s own words, filmmakers Jesse Short Bull and David France revisit the evidence behind his conviction and follow a new generation of Native advocates racing to bring him home after nearly five decades in prison.\nThe film has a St. Johnsbury connection: local residents Jerry Webber and David Roth will join us for a Q&A after the screening.",
+      "imdb": null,
+      "imdbId": null,
+      "trailerUrl": "https://youtu.be/YO9LDIMe7mE",
+      "showtimeLines": [],
+      "poster": {
+        "small": "posters/catamount-arts--free-leonard-peltier-sm.jpg",
+        "large": "posters/catamount-arts--free-leonard-peltier.jpg"
+      },
+      "shows": [
+        {
+          "id": 324201,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2027-01-23T19:00:00",
+          "date": "2027-01-23",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=324201",
+          "ticketTypes": [],
+          "fees": []
+        }
+      ],
+      "source": "catamountarts.org film page"
+    }
+  ],
+  "comingSoon": []
+}

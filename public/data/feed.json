@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T21:49:13.188Z",
+  "generatedAt": "2026-12-24T21:50:13.564Z",
   "timeZone": "America/New_York",
   "cinema": {
     "name": "Star Theatre of St. Johnsbury",
@@ -901,37 +901,6 @@
         "12:30 2:40 4:50"
       ],
       "shows": [
-        {
-          "id": 54107,
-          "placeId": 10,
-          "auditorium": "AUD 3",
-          "time": "2026-12-24T16:50:00",
-          "date": "2026-12-24",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54107&placeId=10&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 54131,
           "placeId": 10,
