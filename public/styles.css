@@ -719,43 +719,82 @@ a.chip:active { background: var(--hairline); }
 /* ---------- theaters, map and finder ---------- */
 
 .map-section { margin-top: 0; }
-.map-wrap {
+.gmap-layout { display: flex; flex-direction: column; gap: 16px; }
+.gmap-wrap {
+  position: relative;
+  height: 320px;
   border: 1px solid var(--hairline);
   border-radius: 4px;
   background: var(--surface);
   overflow: hidden;
 }
-.map-scroll { overflow-x: auto; }
-.theater-map { display: block; width: 100%; height: auto; min-width: 540px; }
-.map-ring { fill: none; stroke: var(--hairline-strong); stroke-width: 1; stroke-dasharray: 3 4; }
-.map-axis { stroke: var(--hairline); stroke-width: 1; }
-.map-region {
-  fill: var(--text-tertiary);
-  font-family: var(--sans);
-  font-size: 11px;
-  letter-spacing: 0.08em;
-}
-.map-ring-label {
-  fill: var(--text-tertiary);
-  font-family: var(--sans);
-  font-size: 10px;
-  text-anchor: middle;
-}
-.map-pin circle { stroke-width: 1.5; transition: stroke 140ms ease-out, stroke-width 140ms ease-out; }
-.map-pin text {
-  font-family: var(--sans);
-  font-size: 9px;
-  font-weight: 600;
-  text-anchor: middle;
-  dominant-baseline: central;
+.gmap-frame { display: block; width: 100%; height: 100%; border: 0; }
+.gmap-rings {
+  position: absolute;
+  left: 50%; top: 50%;
+  transform: translate(-50%, -50%);
   pointer-events: none;
 }
-.map-pin--covered circle { fill: var(--accent-solid); stroke: var(--surface); }
-.map-pin--covered text { fill: var(--on-accent); }
-.map-pin--planned circle { fill: var(--surface); stroke: var(--text-secondary); }
-.map-pin--planned text { fill: var(--text-secondary); }
-.map-pin:hover circle, .map-pin:focus-visible circle { stroke: var(--accent); stroke-width: 2.5; }
-.map-pin:focus-visible { outline: none; }
+.gmap-rings circle { fill: none; stroke: var(--text); stroke-opacity: 0.6; stroke-width: 1.5; stroke-dasharray: 5 4; }
+.gmap-rings text {
+  fill: var(--text);
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 600;
+  text-anchor: middle;
+  paint-order: stroke;
+  stroke: var(--surface);
+  stroke-width: 3px;
+  stroke-linejoin: round;
+}
+.gmap-pins { min-width: 0; }
+.map-pin-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  column-gap: 16px;
+}
+.map-pin-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  padding: 4px 0;
+  border-bottom: 1px solid var(--hairline);
+  font-size: 12px;
+  line-height: 18px;
+}
+.map-pin-num {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border: 1.5px solid var(--text-secondary);
+  border-radius: 50%;
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  text-decoration: none;
+}
+.map-pin-item--covered .map-pin-num { background: var(--accent-solid); border-color: var(--accent-solid); color: var(--on-accent); }
+.map-pin-num:hover { border-color: var(--accent); }
+.map-pin-num:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.map-pin-name {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--text);
+  text-decoration: none;
+}
+.map-pin-name:hover { text-decoration: underline; text-underline-offset: 2px; }
+.map-pin-dist { flex: none; color: var(--text-tertiary); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .map-legend {
   display: flex;
   flex-wrap: wrap;
@@ -853,7 +892,7 @@ a.chip:active { background: var(--hairline); }
   color: var(--text);
 }
 .theater-name a { color: var(--text); text-decoration: none; }
-.theater-name a:hover { text-decoration: underline; text-decoration-underline-offset: 3px; text-decoration-color: var(--accent); }
+.theater-name a:hover { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--accent); }
 .theater-name .icon { color: var(--text-tertiary); margin-left: 4px; }
 .theater-addr { margin: 2px 0 0; font-size: 13px; line-height: 19px; color: var(--text-secondary); }
 .theater-note { margin: 4px 0 0; font-size: 12px; line-height: 18px; color: var(--text-tertiary); }
@@ -867,6 +906,12 @@ a.chip:active { background: var(--hairline); }
 
 @media (min-width: 640px) {
   .filters { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (min-width: 760px) {
+  .gmap-layout { display: grid; grid-template-columns: minmax(0, 1fr) 250px; column-gap: 16px; align-items: start; }
+  .gmap-wrap { height: 440px; }
+  .map-pin-list { grid-template-columns: minmax(0, 1fr); }
 }
 
 /* ---------- phone ---------- */
