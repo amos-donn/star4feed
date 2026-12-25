@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:40:02.852Z",
+  "generatedAt": "2026-12-25T16:17:34.492Z",
   "timeZone": "America/New_York",
   "cinema": {
     "name": "Star Theatre of St. Johnsbury",
@@ -22,7 +22,7 @@
       "imdbId": "tt26735127",
       "showtimeLines": [
         "pp-sub-heading\">",
-        "1:15 4:00"
+        "4:00 6:45 9:15"
       ],
       "shows": [
         {
@@ -898,7 +898,7 @@
       "imdbId": "tt32557122",
       "showtimeLines": [
         "pp-sub-heading\">",
-        "12:30 2:40 4:50"
+        "4:50 7:00 9:05"
       ],
       "shows": [
         {
@@ -1952,7 +1952,7 @@
       "imdbId": "tt21357150",
       "showtimeLines": [
         "pp-sub-heading\">",
-        "12:00 3:00"
+        "3:00 6:00 9:00"
       ],
       "shows": [
         {
@@ -2828,7 +2828,7 @@
       "imdbId": "tt31378509",
       "showtimeLines": [
         "pp-sub-heading\">",
-        "12:15 3:15"
+        "3:15 6:15 9:15"
       ],
       "shows": [
         {
@@ -3696,31 +3696,14 @@
   ],
   "comingSoon": [
     {
-      "id": "children-of-blood-and-bone",
-      "title": "Children of Blood and Bone",
+      "id": "the-beekeeper-2",
+      "title": "The Beekeeper 2",
       "rating": "",
       "runtimeMinutes": null,
       "genres": [],
-      "synopsis": "A young woman and her brother go on a quest to reclaim the magic that was violently stolen from their people, allying with the daughter and son of a king to fight back against his brutal rule.",
-      "imdb": "https://www.imdb.com/title/tt6779038/",
-      "imdbId": "tt6779038",
-      "releaseDate": "2027-01-15",
-      "releasePrecision": "day",
-      "shows": [],
-      "saleOpen": false,
-      "imdbRating": null,
-      "imdbVotes": null,
-      "poster": null
-    },
-    {
-      "id": "animal-friends",
-      "title": "Animal Friends",
-      "rating": "",
-      "runtimeMinutes": null,
-      "genres": [],
-      "synopsis": "Two fugitive animals embark on an adventure across America to find the ranch that was once their home, healing their friendship while pursued by an equally \"odd-couple\" DEA agent and Fish and Wildlife ranger with something to prove.",
-      "imdb": "https://www.imdb.com/title/tt16911616/",
-      "imdbId": "tt16911616",
+      "synopsis": "Now a wanted man, former government assassin Adam Clay continues his vendetta against those who wronged him.",
+      "imdb": "https://www.imdb.com/title/tt35935357/",
+      "imdbId": "tt35935357",
       "releaseDate": "2027-01-15",
       "releasePrecision": "day",
       "shows": [],
@@ -3728,8 +3711,28 @@
       "imdbRating": null,
       "imdbVotes": null,
       "poster": {
-        "small": "posters/animal-friends-sm.jpg",
-        "large": "posters/animal-friends.jpg"
+        "small": "posters/the-beekeeper-2-sm.jpg",
+        "large": "posters/the-beekeeper-2.jpg"
+      }
+    },
+    {
+      "id": "ice-age-boiling-point",
+      "title": "Ice Age: Boiling Point",
+      "rating": "",
+      "runtimeMinutes": null,
+      "genres": [],
+      "synopsis": "A wild adventure through dinosaurs and lava as Manny, Sid, Diego, Ellie, Scrat and the herd explore uncharted regions of the dangerous Lost World.",
+      "imdb": "https://www.imdb.com/title/tt34512981/",
+      "imdbId": "tt34512981",
+      "releaseDate": "2027-02-05",
+      "releasePrecision": "day",
+      "shows": [],
+      "saleOpen": false,
+      "imdbRating": null,
+      "imdbVotes": null,
+      "poster": {
+        "small": "posters/ice-age-boiling-point-sm.jpg",
+        "large": "posters/ice-age-boiling-point.jpg"
       }
     }
   ]
