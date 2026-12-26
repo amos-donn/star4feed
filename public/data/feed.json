@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T15:05:04.887Z",
+  "generatedAt": "2026-12-26T19:31:17.045Z",
   "timeZone": "America/New_York",
   "cinema": {
     "name": "Star Theatre of St. Johnsbury",
@@ -25,37 +25,6 @@
         "1:15 4:00 6:45 9:15"
       ],
       "shows": [
-        {
-          "id": 54153,
-          "placeId": 9,
-          "auditorium": "AUD 2",
-          "time": "2026-12-26T13:15:00",
-          "date": "2026-12-26",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54153&placeId=9&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 54141,
           "placeId": 9,
@@ -800,37 +769,6 @@
         "12:30 2:40 4:50 7:00 9:05"
       ],
       "shows": [
-        {
-          "id": 54155,
-          "placeId": 10,
-          "auditorium": "AUD 3",
-          "time": "2026-12-26T12:30:00",
-          "date": "2026-12-26",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54155&placeId=10&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 54156,
           "placeId": 10,
@@ -1754,37 +1692,6 @@
       ],
       "shows": [
         {
-          "id": 54154,
-          "placeId": 8,
-          "auditorium": "AUD 1",
-          "time": "2026-12-26T12:00:00",
-          "date": "2026-12-26",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54154&placeId=8&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
-        {
           "id": 54140,
           "placeId": 8,
           "auditorium": "AUD 1",
@@ -2528,37 +2435,6 @@
         "12:15 3:15 6:15 9:15"
       ],
       "shows": [
-        {
-          "id": 54157,
-          "placeId": 11,
-          "auditorium": "AUD 4",
-          "time": "2026-12-26T12:15:00",
-          "date": "2026-12-26",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54157&placeId=11&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 54142,
           "placeId": 11,
