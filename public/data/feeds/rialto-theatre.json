@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T19:34:42.760Z",
+  "generatedAt": "2026-12-26T23:25:32.808Z",
   "timeZone": "America/New_York",
   "cinema": {
     "name": "Rialto Theatre",
@@ -31,18 +31,6 @@
         "large": "posters/rialto-theatre--avengers-doomsday.jpg"
       },
       "shows": [
-        {
-          "id": null,
-          "placeId": null,
-          "auditorium": "Screen 1",
-          "time": "2026-12-26T16:00:00",
-          "date": "2026-12-26",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8323?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
-          "ticketTypes": [],
-          "fees": []
-        },
         {
           "id": null,
           "placeId": null,
@@ -234,6 +222,138 @@
           "ticketUrl": "https://ticketing.us.veezi.com/purchase/8337?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
           "ticketTypes": [],
           "fees": []
+        },
+        {
+          "id": null,
+          "placeId": null,
+          "auditorium": "Screen 2",
+          "time": "2027-01-01T12:45:00",
+          "date": "2027-01-01",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8433?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": null,
+          "placeId": null,
+          "auditorium": "Screen 2",
+          "time": "2027-01-01T16:00:00",
+          "date": "2027-01-01",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8434?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": null,
+          "placeId": null,
+          "auditorium": "Screen 2",
+          "time": "2027-01-01T19:15:00",
+          "date": "2027-01-01",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8437?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": null,
+          "placeId": null,
+          "auditorium": "Screen 2",
+          "time": "2027-01-02T12:45:00",
+          "date": "2027-01-02",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8435?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": null,
+          "placeId": null,
+          "auditorium": "Screen 2",
+          "time": "2027-01-02T16:00:00",
+          "date": "2027-01-02",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8436?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": null,
+          "placeId": null,
+          "auditorium": "Screen 2",
+          "time": "2027-01-02T19:15:00",
+          "date": "2027-01-02",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8438?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": null,
+          "placeId": null,
+          "auditorium": "Screen 2 (open captions)",
+          "time": "2027-01-03T12:45:00",
+          "date": "2027-01-03",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8439?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": null,
+          "placeId": null,
+          "auditorium": "Screen 2 (open captions)",
+          "time": "2027-01-03T16:00:00",
+          "date": "2027-01-03",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8440?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": null,
+          "placeId": null,
+          "auditorium": "Screen 2 (open captions)",
+          "time": "2027-01-03T19:15:00",
+          "date": "2027-01-03",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8441?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": null,
+          "placeId": null,
+          "auditorium": "Screen 2",
+          "time": "2027-01-04T19:15:00",
+          "date": "2027-01-04",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8444?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": null,
+          "placeId": null,
+          "auditorium": "Screen 2",
+          "time": "2027-01-06T19:15:00",
+          "date": "2027-01-06",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8445?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
+          "ticketTypes": [],
+          "fees": []
         }
       ],
       "source": "lancasterrialto.com showtimes API"
@@ -258,18 +378,6 @@
         "large": "posters/rialto-theatre--jumanji-open-world.jpg"
       },
       "shows": [
-        {
-          "id": null,
-          "placeId": null,
-          "auditorium": "Screen 2",
-          "time": "2026-12-26T16:15:00",
-          "date": "2026-12-26",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8369?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
-          "ticketTypes": [],
-          "fees": []
-        },
         {
           "id": null,
           "placeId": null,
@@ -459,6 +567,138 @@
           "soldOut": false,
           "available": true,
           "ticketUrl": "https://ticketing.us.veezi.com/purchase/8423?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": null,
+          "placeId": null,
+          "auditorium": "Screen 1",
+          "time": "2027-01-01T13:00:00",
+          "date": "2027-01-01",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8424?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": null,
+          "placeId": null,
+          "auditorium": "Screen 1",
+          "time": "2027-01-01T16:15:00",
+          "date": "2027-01-01",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8425?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": null,
+          "placeId": null,
+          "auditorium": "Screen 1",
+          "time": "2027-01-01T19:00:00",
+          "date": "2027-01-01",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8428?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": null,
+          "placeId": null,
+          "auditorium": "Screen 1",
+          "time": "2027-01-02T13:00:00",
+          "date": "2027-01-02",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8426?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": null,
+          "placeId": null,
+          "auditorium": "Screen 1",
+          "time": "2027-01-02T16:15:00",
+          "date": "2027-01-02",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8427?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": null,
+          "placeId": null,
+          "auditorium": "Screen 1",
+          "time": "2027-01-02T19:00:00",
+          "date": "2027-01-02",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8429?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": null,
+          "placeId": null,
+          "auditorium": "Screen 1 (open captions)",
+          "time": "2027-01-03T13:00:00",
+          "date": "2027-01-03",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8430?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": null,
+          "placeId": null,
+          "auditorium": "Screen 1 (open captions)",
+          "time": "2027-01-03T16:15:00",
+          "date": "2027-01-03",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8431?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": null,
+          "placeId": null,
+          "auditorium": "Screen 1 (open captions)",
+          "time": "2027-01-03T19:00:00",
+          "date": "2027-01-03",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8432?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": null,
+          "placeId": null,
+          "auditorium": "Screen 1",
+          "time": "2027-01-04T19:00:00",
+          "date": "2027-01-04",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8442?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": null,
+          "placeId": null,
+          "auditorium": "Screen 1",
+          "time": "2027-01-06T19:00:00",
+          "date": "2027-01-06",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8443?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
           "ticketTypes": [],
           "fees": []
         }
