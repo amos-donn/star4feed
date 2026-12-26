@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T08:15:42.992Z",
+  "generatedAt": "2026-12-26T15:05:04.887Z",
   "timeZone": "America/New_York",
   "cinema": {
     "name": "Star Theatre of St. Johnsbury",
@@ -8,8 +8,8 @@
     "address": "17 Eastern Ave., St. Johnsbury, VT 05819",
     "ticketHome": "https://app.formovietickets.com/?chain=independent&rtn=18015"
   },
-  "rangeText": null,
-  "imdbRatingsAsOf": "2026-12-25",
+  "rangeText": "Saturday thru Thursday 12/26 - 12/31",
+  "imdbRatingsAsOf": "2026-12-26",
   "nowPlaying": [
     {
       "id": "jumanji-open-world",
@@ -22,7 +22,7 @@
       "imdbId": "tt26735127",
       "showtimeLines": [
         "pp-sub-heading\">",
-        "4:00 6:45 9:15"
+        "1:15 4:00 6:45 9:15"
       ],
       "shows": [
         {
@@ -779,8 +779,8 @@
         }
       ],
       "source": "wordpress+schedule",
-      "imdbRating": 6.2,
-      "imdbVotes": 348,
+      "imdbRating": 6.3,
+      "imdbVotes": 1432,
       "poster": {
         "small": "posters/jumanji-open-world-sm.jpg",
         "large": "posters/jumanji-open-world.jpg"
@@ -797,7 +797,7 @@
       "imdbId": "tt32557122",
       "showtimeLines": [
         "pp-sub-heading\">",
-        "4:50 7:00 9:05"
+        "12:30 2:40 4:50 7:00 9:05"
       ],
       "shows": [
         {
@@ -1733,7 +1733,7 @@
       ],
       "source": "wordpress+schedule",
       "imdbRating": 5.6,
-      "imdbVotes": 231,
+      "imdbVotes": 560,
       "poster": {
         "small": "posters/the-angry-birds-movie-3-sm.jpg",
         "large": "posters/the-angry-birds-movie-3.jpg"
@@ -1750,7 +1750,7 @@
       "imdbId": "tt21357150",
       "showtimeLines": [
         "pp-sub-heading\">",
-        "3:00 6:00 9:00"
+        "12:00 3:00 6:00 9:00"
       ],
       "shows": [
         {
@@ -2507,8 +2507,8 @@
         }
       ],
       "source": "wordpress+schedule",
-      "imdbRating": 6.7,
-      "imdbVotes": 225691,
+      "imdbRating": 6.6,
+      "imdbVotes": 235056,
       "poster": {
         "small": "posters/avengers-doomsday-sm.jpg",
         "large": "posters/avengers-doomsday.jpg"
@@ -2525,7 +2525,7 @@
       "imdbId": "tt31378509",
       "showtimeLines": [
         "pp-sub-heading\">",
-        "3:15 6:15 9:15"
+        "12:15 3:15 6:15 9:15"
       ],
       "shows": [
         {
@@ -3283,7 +3283,7 @@
       ],
       "source": "wordpress+schedule",
       "imdbRating": 7.8,
-      "imdbVotes": 100222,
+      "imdbVotes": 105188,
       "poster": {
         "small": "posters/dune-part-three-sm.jpg",
         "large": "posters/dune-part-three.jpg"
