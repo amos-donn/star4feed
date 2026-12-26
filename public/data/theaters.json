@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "origin": {
     "name": "Star Theatre of St. Johnsbury",
     "address": "17 Eastern Ave, St. Johnsbury, VT 05819",
@@ -63,7 +63,8 @@
       "lon": -71.5700433,
       "distanceMiles": 22.6,
       "website": "https://www.lancasterrialto.com/",
-      "status": "planned"
+      "status": "covered",
+      "feed": "data/feeds/rialto-theatre.json"
     },
     {
       "id": "paramount-twin-cinema",
