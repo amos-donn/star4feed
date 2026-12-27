@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T16:49:22.611Z",
+  "generatedAt": "2026-12-27T21:16:00.922Z",
   "timeZone": "America/New_York",
   "cinema": {
     "name": "Rialto Theatre",
@@ -31,30 +31,6 @@
         "large": "posters/rialto-theatre--avengers-doomsday.jpg"
       },
       "shows": [
-        {
-          "id": null,
-          "placeId": null,
-          "auditorium": "Screen 2 (open captions)",
-          "time": "2026-12-27T12:45:00",
-          "date": "2026-12-27",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8409?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
-          "ticketTypes": [],
-          "fees": []
-        },
-        {
-          "id": null,
-          "placeId": null,
-          "auditorium": "Screen 2 (open captions)",
-          "time": "2026-12-27T16:00:00",
-          "date": "2026-12-27",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8410?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
-          "ticketTypes": [],
-          "fees": []
-        },
         {
           "id": null,
           "placeId": null,
@@ -366,30 +342,6 @@
         "large": "posters/rialto-theatre--jumanji-open-world.jpg"
       },
       "shows": [
-        {
-          "id": null,
-          "placeId": null,
-          "auditorium": "Screen 1 (open captions)",
-          "time": "2026-12-27T13:00:00",
-          "date": "2026-12-27",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8383?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
-          "ticketTypes": [],
-          "fees": []
-        },
-        {
-          "id": null,
-          "placeId": null,
-          "auditorium": "Screen 1 (open captions)",
-          "time": "2026-12-27T16:15:00",
-          "date": "2026-12-27",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8384?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
-          "ticketTypes": [],
-          "fees": []
-        },
         {
           "id": null,
           "placeId": null,
