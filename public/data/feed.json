@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T21:15:56.053Z",
+  "generatedAt": "2026-12-28T01:29:40.301Z",
   "timeZone": "America/New_York",
   "cinema": {
     "name": "Star Theatre of St. Johnsbury",
@@ -25,41 +25,6 @@
         "1:15 4:00 6:45 9:15"
       ],
       "shows": [
-        {
-          "id": 54163,
-          "placeId": 9,
-          "auditorium": "AUD 2",
-          "time": "2026-12-27T18:45:00",
-          "date": "2026-12-27",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54163&placeId=9&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Adult",
-              "total": 8
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Senior",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 54164,
           "placeId": 9,
@@ -606,72 +571,6 @@
         "12:30 2:40 4:50 7:00 9:05"
       ],
       "shows": [
-        {
-          "id": 54162,
-          "placeId": 10,
-          "auditorium": "AUD 3",
-          "time": "2026-12-27T16:50:00",
-          "date": "2026-12-27",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54162&placeId=10&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
-        {
-          "id": 54167,
-          "placeId": 10,
-          "auditorium": "AUD 3",
-          "time": "2026-12-27T19:00:00",
-          "date": "2026-12-27",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54167&placeId=10&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Adult",
-              "total": 8
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Senior",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 54168,
           "placeId": 10,
@@ -1335,41 +1234,6 @@
       ],
       "shows": [
         {
-          "id": 54165,
-          "placeId": 8,
-          "auditorium": "AUD 1",
-          "time": "2026-12-27T18:00:00",
-          "date": "2026-12-27",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54165&placeId=8&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Adult",
-              "total": 8
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Senior",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
-        {
           "id": 54166,
           "placeId": 8,
           "auditorium": "AUD 1",
@@ -1915,41 +1779,6 @@
         "12:15 3:15 6:15 9:15"
       ],
       "shows": [
-        {
-          "id": 54169,
-          "placeId": 11,
-          "auditorium": "AUD 4",
-          "time": "2026-12-27T18:15:00",
-          "date": "2026-12-27",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54169&placeId=11&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Adult",
-              "total": 8
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Senior",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 54170,
           "placeId": 11,
