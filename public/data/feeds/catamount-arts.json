@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T10:30:15.172Z",
+  "generatedAt": "2026-12-29T18:16:19.786Z",
   "timeZone": "America/New_York",
   "cinema": {
     "name": "Catamount Arts",
@@ -179,14 +179,14 @@
           "fees": []
         },
         {
-          "id": 325402,
+          "id": 325202,
           "placeId": null,
           "auditorium": "Catamount Arts Center",
-          "time": "2027-01-16T19:00:00",
-          "date": "2027-01-16",
+          "time": "2027-01-21T19:00:00",
+          "date": "2027-01-21",
           "soldOut": false,
           "available": true,
-          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=325402",
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=325202",
           "ticketTypes": [],
           "fees": []
         }
@@ -385,26 +385,26 @@
           "fees": []
         },
         {
-          "id": 324404,
+          "id": 326601,
           "placeId": null,
           "auditorium": "Catamount Arts Center",
-          "time": "2027-01-30T17:00:00",
-          "date": "2027-01-30",
+          "time": "2027-02-03T19:00:00",
+          "date": "2027-02-03",
           "soldOut": false,
           "available": true,
-          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=324404",
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=326601",
           "ticketTypes": [],
           "fees": []
         },
         {
-          "id": 326402,
+          "id": 326801,
           "placeId": null,
           "auditorium": "Catamount Arts Center",
-          "time": "2027-01-30T19:00:00",
-          "date": "2027-01-30",
+          "time": "2027-02-04T19:00:00",
+          "date": "2027-02-04",
           "soldOut": false,
           "available": true,
-          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=326402",
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=326801",
           "ticketTypes": [],
           "fees": []
         }
