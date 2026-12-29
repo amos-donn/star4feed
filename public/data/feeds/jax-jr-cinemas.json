@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T19:49:44.378Z",
+  "generatedAt": "2026-12-29T02:48:51.402Z",
   "timeZone": "America/New_York",
   "cinema": {
     "name": "Jax Jr. Cinemas",
@@ -28,18 +28,6 @@
         "large": "posters/jax-jr-cinemas--avengers-doomsday.jpg"
       },
       "shows": [
-        {
-          "id": null,
-          "placeId": null,
-          "auditorium": "Jax Jr. Cinemas",
-          "time": "2026-12-28T19:00:00",
-          "date": "2026-12-28",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": null,
-          "ticketTypes": [],
-          "fees": []
-        },
         {
           "id": null,
           "placeId": null,
@@ -239,18 +227,6 @@
         "large": "posters/jax-jr-cinemas--jumanji-open-world.jpg"
       },
       "shows": [
-        {
-          "id": null,
-          "placeId": null,
-          "auditorium": "Jax Jr. Cinemas",
-          "time": "2026-12-28T19:00:00",
-          "date": "2026-12-28",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": null,
-          "ticketTypes": [],
-          "fees": []
-        },
         {
           "id": null,
           "placeId": null,
