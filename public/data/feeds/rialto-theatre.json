@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:03:22.234Z",
+  "generatedAt": "2026-12-30T20:23:35.400Z",
   "timeZone": "America/New_York",
   "cinema": {
     "name": "Rialto Theatre",
@@ -31,18 +31,6 @@
         "large": "posters/rialto-theatre--avengers-doomsday.jpg"
       },
       "shows": [
-        {
-          "id": null,
-          "placeId": null,
-          "auditorium": "Screen 2",
-          "time": "2026-12-30T12:45:00",
-          "date": "2026-12-30",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8328?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
-          "ticketTypes": [],
-          "fees": []
-        },
         {
           "id": null,
           "placeId": null,
@@ -262,18 +250,6 @@
           "id": null,
           "placeId": null,
           "auditorium": "Screen 1",
-          "time": "2026-12-30T13:00:00",
-          "date": "2026-12-30",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8416?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
-          "ticketTypes": [],
-          "fees": []
-        },
-        {
-          "id": null,
-          "placeId": null,
-          "auditorium": "Screen 1",
           "time": "2026-12-30T16:15:00",
           "date": "2026-12-30",
           "soldOut": false,
@@ -459,6 +435,147 @@
           "soldOut": false,
           "available": true,
           "ticketUrl": "https://ticketing.us.veezi.com/purchase/8443?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
+          "ticketTypes": [],
+          "fees": []
+        }
+      ],
+      "source": "lancasterrialto.com showtimes API"
+    },
+    {
+      "id": "i-play-rocky",
+      "title": "I Play Rocky",
+      "rating": "PG-13",
+      "runtimeMinutes": 128,
+      "genres": [
+        "Biopic"
+      ],
+      "synopsis": "The film is an electrifying true story about an unknown actor with an unshakable belief that he wasn’t just meant to write Rocky—he was meant to be Rocky Balboa. Told “no” at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds. The result is the ultimate underdog story behind the ultimate underdog movie.",
+      "imdb": null,
+      "imdbId": null,
+      "trailerUrl": null,
+      "showtimeLines": [],
+      "poster": {
+        "small": "posters/rialto-theatre--i-play-rocky.jpg",
+        "large": "posters/rialto-theatre--i-play-rocky.jpg"
+      },
+      "shows": [
+        {
+          "id": null,
+          "placeId": null,
+          "auditorium": "Screen 1",
+          "time": "2027-01-07T19:00:00",
+          "date": "2027-01-07",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8446?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": null,
+          "placeId": null,
+          "auditorium": "Screen 1",
+          "time": "2027-01-08T19:00:00",
+          "date": "2027-01-08",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8447?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": null,
+          "placeId": null,
+          "auditorium": "Screen 1",
+          "time": "2027-01-09T13:00:00",
+          "date": "2027-01-09",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8451?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": null,
+          "placeId": null,
+          "auditorium": "Screen 1",
+          "time": "2027-01-09T16:00:00",
+          "date": "2027-01-09",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8452?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": null,
+          "placeId": null,
+          "auditorium": "Screen 1",
+          "time": "2027-01-09T19:00:00",
+          "date": "2027-01-09",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8448?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": null,
+          "placeId": null,
+          "auditorium": "Screen 1 (open captions)",
+          "time": "2027-01-10T13:00:00",
+          "date": "2027-01-10",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8453?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": null,
+          "placeId": null,
+          "auditorium": "Screen 1 (open captions)",
+          "time": "2027-01-10T16:00:00",
+          "date": "2027-01-10",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8454?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": null,
+          "placeId": null,
+          "auditorium": "Screen 1 (open captions)",
+          "time": "2027-01-10T19:00:00",
+          "date": "2027-01-10",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8455?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": null,
+          "placeId": null,
+          "auditorium": "Screen 1",
+          "time": "2027-01-11T19:00:00",
+          "date": "2027-01-11",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8449?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": null,
+          "placeId": null,
+          "auditorium": "Screen 1",
+          "time": "2027-01-13T19:00:00",
+          "date": "2027-01-13",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8450?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
           "ticketTypes": [],
           "fees": []
         }
