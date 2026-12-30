@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T05:15:51.461Z",
+  "generatedAt": "2026-12-30T13:03:12.729Z",
   "timeZone": "America/New_York",
   "cinema": {
     "name": "Star Theatre of St. Johnsbury",
@@ -9,7 +9,7 @@
     "ticketHome": "https://app.formovietickets.com/?chain=independent&rtn=18015"
   },
   "rangeText": "Saturday thru Thursday 12/26 - 12/31",
-  "imdbRatingsAsOf": "2026-12-29",
+  "imdbRatingsAsOf": "2026-12-30",
   "nowPlaying": [
     {
       "id": "jumanji-open-world",
@@ -955,7 +955,7 @@
       ],
       "source": "wordpress+schedule",
       "imdbRating": 6.2,
-      "imdbVotes": 5981,
+      "imdbVotes": 7418,
       "poster": {
         "small": "posters/jumanji-open-world-sm.jpg",
         "large": "posters/jumanji-open-world.jpg"
@@ -2114,7 +2114,7 @@
       ],
       "source": "wordpress+schedule",
       "imdbRating": 5.5,
-      "imdbVotes": 1056,
+      "imdbVotes": 1205,
       "poster": {
         "small": "posters/the-angry-birds-movie-3-sm.jpg",
         "large": "posters/the-angry-birds-movie-3.jpg"
@@ -3064,7 +3064,7 @@
       ],
       "source": "wordpress+schedule",
       "imdbRating": 6.6,
-      "imdbVotes": 261442,
+      "imdbVotes": 268835,
       "poster": {
         "small": "posters/avengers-doomsday-sm.jpg",
         "large": "posters/avengers-doomsday.jpg"
@@ -4013,8 +4013,8 @@
         }
       ],
       "source": "wordpress+schedule",
-      "imdbRating": 7.8,
-      "imdbVotes": 125900,
+      "imdbRating": 7.7,
+      "imdbVotes": 132545,
       "poster": {
         "small": "posters/dune-part-three-sm.jpg",
         "large": "posters/dune-part-three.jpg"
