@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T16:39:05.041Z",
+  "generatedAt": "2026-12-31T22:29:46.105Z",
   "timeZone": "America/New_York",
   "cinema": {
     "name": "Star Theatre of St. Johnsbury",
@@ -25,68 +25,6 @@
         "1:15 4:00 6:45 9:15"
       ],
       "shows": [
-        {
-          "id": 54239,
-          "placeId": 9,
-          "auditorium": "AUD 2",
-          "time": "2026-12-31T13:15:00",
-          "date": "2026-12-31",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54239&placeId=9&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
-        {
-          "id": 54228,
-          "placeId": 9,
-          "auditorium": "AUD 2",
-          "time": "2026-12-31T16:00:00",
-          "date": "2026-12-31",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54228&placeId=9&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 54231,
           "placeId": 9,
@@ -843,99 +781,6 @@
         "12:30 2:40 4:50 7:00 9:05"
       ],
       "shows": [
-        {
-          "id": 54241,
-          "placeId": 10,
-          "auditorium": "AUD 3",
-          "time": "2026-12-31T12:30:00",
-          "date": "2026-12-31",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54241&placeId=10&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
-        {
-          "id": 54242,
-          "placeId": 10,
-          "auditorium": "AUD 3",
-          "time": "2026-12-31T14:40:00",
-          "date": "2026-12-31",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54242&placeId=10&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
-        {
-          "id": 54230,
-          "placeId": 10,
-          "auditorium": "AUD 3",
-          "time": "2026-12-31T16:50:00",
-          "date": "2026-12-31",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54230&placeId=10&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 54235,
           "placeId": 10,
@@ -1840,68 +1685,6 @@
       ],
       "shows": [
         {
-          "id": 54240,
-          "placeId": 8,
-          "auditorium": "AUD 1",
-          "time": "2026-12-31T12:00:00",
-          "date": "2026-12-31",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54240&placeId=8&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
-        {
-          "id": 54227,
-          "placeId": 8,
-          "auditorium": "AUD 1",
-          "time": "2026-12-31T15:00:00",
-          "date": "2026-12-31",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54227&placeId=8&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
-        {
           "id": 54233,
           "placeId": 8,
           "auditorium": "AUD 1",
@@ -2657,68 +2440,6 @@
         "12:15 3:15 6:15 9:15"
       ],
       "shows": [
-        {
-          "id": 54226,
-          "placeId": 11,
-          "auditorium": "AUD 4",
-          "time": "2026-12-31T12:15:00",
-          "date": "2026-12-31",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54226&placeId=11&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
-        {
-          "id": 54229,
-          "placeId": 11,
-          "auditorium": "AUD 4",
-          "time": "2026-12-31T15:15:00",
-          "date": "2026-12-31",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54229&placeId=11&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Matinee",
-              "total": 6
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 54237,
           "placeId": 11,

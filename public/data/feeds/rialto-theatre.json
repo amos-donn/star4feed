@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T16:39:09.713Z",
+  "generatedAt": "2026-12-31T22:29:53.234Z",
   "timeZone": "America/New_York",
   "cinema": {
     "name": "Rialto Theatre",
@@ -31,30 +31,6 @@
         "large": "posters/rialto-theatre--avengers-doomsday.jpg"
       },
       "shows": [
-        {
-          "id": null,
-          "placeId": null,
-          "auditorium": "Screen 2",
-          "time": "2026-12-31T12:45:00",
-          "date": "2026-12-31",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8330?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
-          "ticketTypes": [],
-          "fees": []
-        },
-        {
-          "id": null,
-          "placeId": null,
-          "auditorium": "Screen 2",
-          "time": "2026-12-31T16:00:00",
-          "date": "2026-12-31",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8331?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
-          "ticketTypes": [],
-          "fees": []
-        },
         {
           "id": null,
           "placeId": null,
@@ -222,30 +198,6 @@
         "large": "posters/rialto-theatre--jumanji-open-world.jpg"
       },
       "shows": [
-        {
-          "id": null,
-          "placeId": null,
-          "auditorium": "Screen 1",
-          "time": "2026-12-31T13:00:00",
-          "date": "2026-12-31",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8418?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
-          "ticketTypes": [],
-          "fees": []
-        },
-        {
-          "id": null,
-          "placeId": null,
-          "auditorium": "Screen 1",
-          "time": "2026-12-31T16:15:00",
-          "date": "2026-12-31",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://ticketing.us.veezi.com/purchase/8419?siteToken=s2ga2hwp1k3nzpmztjjz5c3brg",
-          "ticketTypes": [],
-          "fees": []
-        },
         {
           "id": null,
           "placeId": null,
