@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T08:23:29.464Z",
+  "generatedAt": "2026-12-31T16:39:07.929Z",
   "timeZone": "America/New_York",
   "cinema": {
     "name": "Catamount Arts",
@@ -246,18 +246,6 @@
       },
       "shows": [
         {
-          "id": 326201,
-          "placeId": null,
-          "auditorium": "Catamount Arts Center",
-          "time": "2027-01-23T19:00:00",
-          "date": "2027-01-23",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=326201",
-          "ticketTypes": [],
-          "fees": []
-        },
-        {
           "id": 324403,
           "placeId": null,
           "auditorium": "Catamount Arts Center",
@@ -362,6 +350,18 @@
           "soldOut": false,
           "available": true,
           "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=326002",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": 326601,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2027-02-03T19:00:00",
+          "date": "2027-02-03",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=326601",
           "ticketTypes": [],
           "fees": []
         }
