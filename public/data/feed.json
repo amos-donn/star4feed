@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T01:15:04.498Z",
+  "generatedAt": "2026-12-31T08:23:25.905Z",
   "timeZone": "America/New_York",
   "cinema": {
     "name": "Star Theatre of St. Johnsbury",
@@ -9,7 +9,7 @@
     "ticketHome": "https://app.formovietickets.com/?chain=independent&rtn=18015"
   },
   "rangeText": "Saturday thru Thursday 12/26 - 12/31",
-  "imdbRatingsAsOf": "2026-12-30",
+  "imdbRatingsAsOf": "2026-12-31",
   "nowPlaying": [
     {
       "id": "jumanji-open-world",
@@ -25,41 +25,6 @@
         "1:15 4:00 6:45 9:15"
       ],
       "shows": [
-        {
-          "id": 54215,
-          "placeId": 9,
-          "auditorium": "AUD 2",
-          "time": "2026-12-30T21:15:00",
-          "date": "2026-12-30",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54215&placeId=9&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Adult",
-              "total": 8
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Senior",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 54239,
           "placeId": 9,
@@ -858,7 +823,7 @@
       ],
       "source": "wordpress+schedule",
       "imdbRating": 6.2,
-      "imdbVotes": 7418,
+      "imdbVotes": 8933,
       "poster": {
         "small": "posters/jumanji-open-world-sm.jpg",
         "large": "posters/jumanji-open-world.jpg"
@@ -878,41 +843,6 @@
         "12:30 2:40 4:50 7:00 9:05"
       ],
       "shows": [
-        {
-          "id": 54219,
-          "placeId": 10,
-          "auditorium": "AUD 3",
-          "time": "2026-12-30T21:05:00",
-          "date": "2026-12-30",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54219&placeId=10&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Adult",
-              "total": 8
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Senior",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 54241,
           "placeId": 10,
@@ -1889,7 +1819,7 @@
       ],
       "source": "wordpress+schedule",
       "imdbRating": 5.5,
-      "imdbVotes": 1205,
+      "imdbVotes": 1371,
       "poster": {
         "small": "posters/the-angry-birds-movie-3-sm.jpg",
         "large": "posters/the-angry-birds-movie-3.jpg"
@@ -1909,41 +1839,6 @@
         "12:00 3:00 6:00 9:00"
       ],
       "shows": [
-        {
-          "id": 54217,
-          "placeId": 8,
-          "auditorium": "AUD 1",
-          "time": "2026-12-30T21:00:00",
-          "date": "2026-12-30",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54217&placeId=8&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Adult",
-              "total": 8
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Senior",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 54240,
           "placeId": 8,
@@ -2742,7 +2637,7 @@
       ],
       "source": "wordpress+schedule",
       "imdbRating": 6.6,
-      "imdbVotes": 268835,
+      "imdbVotes": 275720,
       "poster": {
         "small": "posters/avengers-doomsday-sm.jpg",
         "large": "posters/avengers-doomsday.jpg"
@@ -2762,41 +2657,6 @@
         "12:15 3:15 6:15 9:15"
       ],
       "shows": [
-        {
-          "id": 54221,
-          "placeId": 11,
-          "auditorium": "AUD 4",
-          "time": "2026-12-30T21:15:00",
-          "date": "2026-12-30",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54221&placeId=11&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Adult",
-              "total": 8
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Senior",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 54226,
           "placeId": 11,
@@ -3595,7 +3455,7 @@
       ],
       "source": "wordpress+schedule",
       "imdbRating": 7.7,
-      "imdbVotes": 132545,
+      "imdbVotes": 139349,
       "poster": {
         "small": "posters/dune-part-three-sm.jpg",
         "large": "posters/dune-part-three.jpg"

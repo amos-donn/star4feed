@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T01:15:07.850Z",
+  "generatedAt": "2026-12-31T08:23:29.464Z",
   "timeZone": "America/New_York",
   "cinema": {
     "name": "Catamount Arts",
@@ -246,30 +246,6 @@
       },
       "shows": [
         {
-          "id": 324802,
-          "placeId": null,
-          "auditorium": "Catamount Arts Center",
-          "time": "2027-01-22T19:00:00",
-          "date": "2027-01-22",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=324802",
-          "ticketTypes": [],
-          "fees": []
-        },
-        {
-          "id": 326001,
-          "placeId": null,
-          "auditorium": "Catamount Arts Center",
-          "time": "2027-01-23T17:00:00",
-          "date": "2027-01-23",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=326001",
-          "ticketTypes": [],
-          "fees": []
-        },
-        {
           "id": 326201,
           "placeId": null,
           "auditorium": "Catamount Arts Center",
@@ -318,6 +294,54 @@
           "fees": []
         },
         {
+          "id": 324203,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2027-01-28T19:00:00",
+          "date": "2027-01-28",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=324203",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": 326401,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2027-01-29T19:00:00",
+          "date": "2027-01-29",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=326401",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": 324404,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2027-01-30T17:00:00",
+          "date": "2027-01-30",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=324404",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
+          "id": 326402,
+          "placeId": null,
+          "auditorium": "Catamount Arts Center",
+          "time": "2027-01-30T19:00:00",
+          "date": "2027-01-30",
+          "soldOut": false,
+          "available": true,
+          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=326402",
+          "ticketTypes": [],
+          "fees": []
+        },
+        {
           "id": 324405,
           "placeId": null,
           "auditorium": "Catamount Arts Center",
@@ -338,30 +362,6 @@
           "soldOut": false,
           "available": true,
           "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=326002",
-          "ticketTypes": [],
-          "fees": []
-        },
-        {
-          "id": 326601,
-          "placeId": null,
-          "auditorium": "Catamount Arts Center",
-          "time": "2027-02-03T19:00:00",
-          "date": "2027-02-03",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=326601",
-          "ticketTypes": [],
-          "fees": []
-        },
-        {
-          "id": 326801,
-          "placeId": null,
-          "auditorium": "Catamount Arts Center",
-          "time": "2027-02-04T19:00:00",
-          "date": "2027-02-04",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://www.catamountarts.org/find-tickets?EventInstanceID=326801",
           "ticketTypes": [],
           "fees": []
         }
