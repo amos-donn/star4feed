@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T01:06:16.671Z",
+  "generatedAt": "2027-01-02T08:10:05.345Z",
   "timeZone": "America/New_York",
   "cinema": {
     "name": "Star Theatre of St. Johnsbury",
@@ -9,7 +9,7 @@
     "ticketHome": "https://app.formovietickets.com/?chain=independent&rtn=18015"
   },
   "rangeText": "Friday thru Wednesday 1/1 - 1/6",
-  "imdbRatingsAsOf": "2027-01-01",
+  "imdbRatingsAsOf": "2027-01-02",
   "nowPlaying": [
     {
       "id": "jumanji-open-world",
@@ -27,41 +27,6 @@
         "Fri thru Tues Early Matinee 1:15"
       ],
       "shows": [
-        {
-          "id": 54249,
-          "placeId": 9,
-          "auditorium": "AUD 2",
-          "time": "2027-01-01T21:15:00",
-          "date": "2027-01-01",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54249&placeId=9&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Adult",
-              "total": 8
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Senior",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 54273,
           "placeId": 9,
@@ -596,7 +561,7 @@
       ],
       "source": "wordpress+schedule",
       "imdbRating": 6.2,
-      "imdbVotes": 10329,
+      "imdbVotes": 11259,
       "poster": {
         "small": "posters/jumanji-open-world-sm.jpg",
         "large": "posters/jumanji-open-world.jpg"
@@ -618,41 +583,6 @@
         "Fri thru Tues Early Matinees 12:30 2:40"
       ],
       "shows": [
-        {
-          "id": 54253,
-          "placeId": 10,
-          "auditorium": "AUD 3",
-          "time": "2027-01-01T21:05:00",
-          "date": "2027-01-01",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54253&placeId=10&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Adult",
-              "total": 8
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Senior",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 54275,
           "placeId": 10,
@@ -1303,7 +1233,7 @@
       ],
       "source": "wordpress+schedule",
       "imdbRating": 5.5,
-      "imdbVotes": 1518,
+      "imdbVotes": 1653,
       "poster": {
         "small": "posters/the-angry-birds-movie-3-sm.jpg",
         "large": "posters/the-angry-birds-movie-3.jpg"
@@ -1325,41 +1255,6 @@
         "Fri thru Tues Early Matinee 12:00"
       ],
       "shows": [
-        {
-          "id": 54251,
-          "placeId": 8,
-          "auditorium": "AUD 1",
-          "time": "2027-01-01T21:00:00",
-          "date": "2027-01-01",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54251&placeId=8&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Adult",
-              "total": 8
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Senior",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 54274,
           "placeId": 8,
@@ -1894,7 +1789,7 @@
       ],
       "source": "wordpress+schedule",
       "imdbRating": 6.5,
-      "imdbVotes": 281494,
+      "imdbVotes": 285650,
       "poster": {
         "small": "posters/avengers-doomsday-sm.jpg",
         "large": "posters/avengers-doomsday.jpg"
@@ -1916,41 +1811,6 @@
         "Fri thru Tues Early Matinee 12:15"
       ],
       "shows": [
-        {
-          "id": 54255,
-          "placeId": 11,
-          "auditorium": "AUD 4",
-          "time": "2027-01-01T21:15:00",
-          "date": "2027-01-01",
-          "soldOut": false,
-          "available": true,
-          "ticketUrl": "https://app.formovietickets.com/?chain=independent&rtn=18015&showId=54255&placeId=11&page=pickTicket",
-          "ticketTypes": [
-            {
-              "name": "Adult",
-              "total": 8
-            },
-            {
-              "name": "Member",
-              "total": 6
-            },
-            {
-              "name": "Senior",
-              "total": 6
-            },
-            {
-              "name": "Child/Senior",
-              "total": 5
-            }
-          ],
-          "fees": [
-            {
-              "name": "Ticket Fee",
-              "type": "ticket",
-              "amount": 1
-            }
-          ]
-        },
         {
           "id": 54260,
           "placeId": 11,
@@ -2485,7 +2345,7 @@
       ],
       "source": "wordpress+schedule",
       "imdbRating": 7.7,
-      "imdbVotes": 145554,
+      "imdbVotes": 149272,
       "poster": {
         "small": "posters/dune-part-three-sm.jpg",
         "large": "posters/dune-part-three.jpg"
